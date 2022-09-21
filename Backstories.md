@@ -1,6 +1,6 @@
 At the start of each run you will need to select a backstory, you do this by clicking ZomBeef in the Hub and selecting one. You will then be teleported to a room where you can either confirm the backstory or deny (by typing yes or no in chat), once you confirm you then select your character name by typing it in the chat. 
 
-* Nurse - Starts with a 9 slot Backpack. Raises effectiveness of bandages (3 instead of 2 hearts)/ first aid kits (5 instead of 4 Hearts)
+* Nurse - Starts with a 9 slot Backpack. Raises effectiveness of health items
 * Athlete - Can sprint faster (faster acceleration)
 * Soldier - Does more damage
 * Cop - Reduction in damage taken
