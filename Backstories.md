@@ -1,18 +1,18 @@
 At the start of each run you will need to select a backstory, you do this by clicking ZomBeef in the Hub and selecting one. You will then be teleported to a room where you can either confirm the backstory or deny (by typing yes or no in chat), once you confirm you then select your character name by typing it in the chat. 
 
-Nurse - Starts with a 9 slot Backpack. Raises effectiveness of bandages (3 instead of 2 hearts)/ first aid kits (5 instead of 4 Hearts)
-Athlete - Can sprint faster (faster acceleration)
-Soldier - Does more damage
-Cop - Reduction in damage taken
-Chef - Raises effectiveness of all foods (increase each item by 1 on use)
-Spy - Has Night Vision
-Tailor - Only one that can repair armor (currently disabled)
-Mechanic - Only one that can repair items (currently disabled)
+* Nurse - Starts with a 9 slot Backpack. Raises effectiveness of bandages (3 instead of 2 hearts)/ first aid kits (5 instead of 4 Hearts)
+* Athlete - Can sprint faster (faster acceleration)
+* Soldier - Does more damage
+* Cop - Reduction in damage taken
+* Chef - Raises effectiveness of all foods (increase each item by 1 on use)
+* Spy - Has Night Vision
+* Tailor - Only one that can repair armor (currently disabled)
+* Mechanic - Only one that can repair items (currently disabled)
 
 **Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/)
-Vet - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
-Baller - Can jump higher
-Survivalist - Hunger and Thirst decreases slower
-Free Runner - Reduced fall damage
-Librarian - Sneaks quicker
-Gambler - Increase of luck on mob drops
+* Vet - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
+* Baller - Can jump higher
+* Survivalist - Hunger and Thirst decreases slower
+* Free Runner - Reduced fall damage
+* Librarian - Sneaks quicker
+* Gambler - Increase of luck on mob drops
