@@ -12,7 +12,7 @@ At the start of each run you will need to select a backstory, you do this by cli
 **Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/)
 * Vet - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
 * Baller - Can jump higher
-* Survivalist - Hunger and Thirst decreases slower
+* Survivalist - Starts with a 18 slot Backpack, Hunger and Thirst decreases slower
 * Free Runner - Reduced fall damage
 * Librarian - Sneaks quicker
 * Gambler - Increase of luck on mob drops
