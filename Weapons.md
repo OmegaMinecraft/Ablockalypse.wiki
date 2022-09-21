@@ -2,7 +2,7 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 
 **Piercing**
 * Pitchfork
-* Scrap Metal Spear (Craftable only)
+* Scrap Metal Spear (Craftable using 3 Scrap metal and a Stick)
 
 **Slashing**
 * Meat Clever
@@ -23,7 +23,7 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 * SledgeHammer (Requires 2 hands to use, slows player down when held)
 
 **Ranged**
-Compound Bow
-Recurve CrossBow
-Molotov
-Arrows (craftable)
+* Compound Bow
+* Recurve CrossBow
+* Molotov (craftable using Alcohol and Junkmail)
+* Arrows (craftable using Scrap metal, a Stick and Feather)
