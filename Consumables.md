@@ -11,7 +11,6 @@
 * Maple Syrup
 * Jam
 * Peanut Butter
-* Alcohol
 * Moldy Bread
 * Bird Meat
 * Sandwich
@@ -20,6 +19,7 @@
 * Canned Tuna
 
 **Drinks**
+* Alcohol - Doesn't add to thirst, used to craft molotovs with junkmail
 * Water Bottle
 * Soda
 * Fruit Juice
