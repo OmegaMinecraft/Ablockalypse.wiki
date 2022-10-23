@@ -10,7 +10,7 @@ At the start of each run you will need to select a backstory, you do this by cli
 * **Mechanic** - Only one that can repair items (in their inventory)
 * **LockSmith** - Can pick Safe House locks 50% quicker
 
-**Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/)
+**Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/) Available individually and with Ranks.
 * **Vet** - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
 * **Baller** - Can jump higher
 * **Survivalist** - Starts with a 18 slot Backpack, Hunger and Thirst decreases slower
