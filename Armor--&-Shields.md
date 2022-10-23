@@ -19,76 +19,76 @@
 
 * **Football Helmet** Armor +1 Armor Toughness +2 Max Durability 55
 
-**EPIC**
+**Epic**
 
 * **Tactical Helmet** Armor +2 Armor Toughness +2 Max Durability 275
 
 # **Chestplates**
 
-**COMMON**
+**Common**
 
 * **Life Jacket** Armor +3 Max Durability 80
 
-**RARE**
+**Rare**
 
 * **Football Shoulder Pads** Armor +5 Max Durability 112
 * **Baseball Chest Protector** Armor +5 Max Durability 240
 
-**UNIQUE**
+**Unique**
 
 * **Bullet Proof Vest** Armor +6 Armor Toughness +2 Max Durability 240
 
-**EPIC**
+**Epic**
 
 * **Tactical Vest** Armor +8 Armor Toughness +2 Max Durability 528
 
 # **Leggings**
 
-**COMMON**
+**Common**
 
 * **Hockey Shorts** Armor +2 Max Durability 75
 
-**UNCOMMON**
+**Uncommon**
 
 * **Knee Pads** Armor +3 Max Durability 105
 
-**RARE**
+**Rare**
 
 * **Thick Jeans** Armor +4 Max Durability 225
 
-**VERY RARE**
+**Very Rare**
 
 * **Shin Guards** Armor +5 Max Durability 225
 
-**EPIC**
+**Epic**
 
 * **Tactical Pants** Armor +6 Armor Toughness +2 Max Durability 495
 
 # **Boots**
 
-**COMMON**
+**Common**
 
 * **Running Shoes** Armor +1 Max Durability 65
 
-**UNCOMMON**
+**Uncommon**
 
 * **Leather Boots** Armor +1 Max Durability 91
 
-**RARE**
+**Rare**
 
 * **Firefighter Boots** Armor +1 Max Durability 195
 
-**VERY RARE**
+**Very Rare**
 
 * **Steel Toe Boots** Armor +2 Max Durability 195
 
-**EPIC**
+**Epic**
 
 * **Tactical Boots** Armor +3 Armor Toughness +2 Max Durability 429
 
 # **Shield**
 
-**UNIQUE**
+**Unique**
 
 * **Riot Shield** Block Power (Base stat) 75% Block Raiting (Base Stat) 50% Max Durability 512
 
