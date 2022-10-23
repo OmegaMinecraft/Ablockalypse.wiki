@@ -8,7 +8,7 @@ At the start of each run you will need to select a backstory, you do this by cli
 * **Spy** - Has Night Vision
 * **Tailor** - Only one that can repair armor (in their inventory)
 * **Mechanic** - Only one that can repair items (in their inventory)
-* **LockSmith** - Can pick Safe House locks 50% quicker
+* **LockSmith** - Can break Safe House doors 50% quicker
 
 **Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/) Available individually and with Ranks.
 * **Vet** - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
