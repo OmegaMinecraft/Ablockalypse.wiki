@@ -3,10 +3,10 @@ Some of the items are needed to unlock areas to find other Collectable items, th
 
 # **Journals**
 
-# **TOYS**
+# **Toys**
 
-# **RECIPES**
+# **Recipes**
 
-# **NOTES**
+# **Notes**
 
-# **OTHER**
+# **Other**
