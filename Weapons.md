@@ -1,15 +1,15 @@
-There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Ranged.
+There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Ranged. These are the base stats for each weapon, the actual stat in game is randomised (usual within 0.5 either side of the base stat)
 
-**Piercing**
+**Piercing Weapons**
 * Pitchfork
 * Scrap Metal Spear (Craftable using 3 Scrap metal and a Stick)
 
-**Slashing**
-* Meat Clever
-* Machete
-* Fire Axe (Requires 2 hands to use, slows player down when held)
-* Hunting Knife
-* Katana
+**Slashing Weapons**
+* Meat Clever RARE Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 250
+* Machete VERY RARE Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 312
+* Fire Axe (Requires 2 hands to use, slows player down when held) RARE Attack Damage 7 Attack Speed 1.0 Crit Strike Chance 8% Max Durability 312
+* Hunting Knife VERY RARE Attack Damage 6.0 Attack Speed 2.0 Crit Strike Chance 15% Max Durability 312
+* Katana EPIC Attack Damage 7.0 Attack Speed 1.6 Crit Strike Chance 10% Max Durability 502
 
 **Blunt**
 * 2x4
