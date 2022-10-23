@@ -10,7 +10,7 @@ Used by right clicking
 * **Cough Syrup** - Heals 2 Hearts
 * **Pills** - Heals 2 Hearts
 
-**These can also be used on to heal others by shift right clicking**
+**These can also be used to heal others by shift right clicking**
 
 **RARE**
 
