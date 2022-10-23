@@ -1,21 +1,21 @@
 # **Helmets**
-**COMMON**
+**Common**
 
 * **Bicycle Helmet** Armor +1 Max Durability 55
 
-**UNCOMMON**
+**Uncommon**
 
 * **Construction Hat** Armor +2 Max Durability 77
 
-**RARE**
+**Rare**
 
 * **Hockey Mask** Armor +2 Max Durability 165
 
-**VERY RARE**
+**Very Rare**
 
 * **Motorcycle Helmet** Armor +2 Max Durability 165
 
-**UNIQUE**
+**Unique**
 
 * **Football Helmet** Armor +1 Armor Toughness +2 Max Durability 55
 
