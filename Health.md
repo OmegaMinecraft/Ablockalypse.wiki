@@ -1,26 +1,26 @@
 # **Health Items**
 Used by right clicking
 
-**COMMON**
+**Common**
 
 * **Vitamins** - Heals 1 Heart
 
-**UNCOMMON**
+**Uncommon**
 
 * **Cough Syrup** - Heals 2 Hearts
 * **Pills** - Heals 2 Hearts
 
 **These can also be used to heal others by shift right clicking**
 
-**RARE**
+**Rare**
 
 * **Anti-bac Wipes** - Heals 2 Hearts
 
-**VERY RARE**
+**Very Rare**
 
 * **Aloe Cream** - Heals 3 Hearts
 * **Bandage** - Heals 4 Hearts
 
-**EPIC**
+**Epic**
 
 * **Medkit** - Heals 6 Hearts
