@@ -26,7 +26,7 @@
 * **Binoculars** Good for spying and seeing things far away
 
 **Unique**
-* **Teddy Bear** Gives off Heart Particles when held
+* **Teddy Bear** Gives off Heart Particles when held and can be traded with merchants
 
 
 
