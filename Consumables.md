@@ -1,4 +1,4 @@
-**FOOD ITEMS**
+# **FOOD ITEMS**
 
 **COMMON**
 * **Green Potato** Restores 1 Haunch Saturation 0.6 Poison effect 5 seconds 
@@ -32,7 +32,7 @@
 
 
 
-**DRINK ITEMS**
+# **DRINK ITEMS**
 
 **COMMON**
 * **Water Bottle** Restores 2 Thirst
