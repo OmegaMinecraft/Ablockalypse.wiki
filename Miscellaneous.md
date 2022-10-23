@@ -1,15 +1,32 @@
 **Miscellaneous Items**
-* Crushed Can
-* CD
-* Broken CD
-* Broken Plate
-* Broken Bottle
-* Empty Can
-* Egg Shell
-* Stick
-* Feather
-* Junk Mail (used to trade and craft molotovs with alcohol)
-* Pliers - Used to deconstruct weapons and armor
-* Scrap Metal
-* Binoculars
-* Teddy Bear - Gives off Heart Particles when held
+
+**Common**
+
+* **Broken Bottle** Used to trade with merchants
+* **Broken Plate** Used to trade with merchants
+* **Crushed Can** Used to trade with merchants
+* **Egg Shell** Used to trade with merchants
+* **Empty Can** Used to trade with merchants
+* **CD** Used to trade with merchants
+* **Broken CD** Used to trade with merchants
+
+**Uncommon**
+
+* **Junk Mail** Used to trade with merchants and craft molotovs with alcohol
+* **Pliers** Used to deconstruct weapons and armor
+* **Feather** Used to trade with merchants and craft arrows
+* **Stick** Used to trade with merchants, craft arrows, scrap metal spear and used by the Vet for taming Wolves
+
+**Rare**
+
+* **Scrap Metal** Used to trade with merchants, craft the scrap metal spear and purchase items
+
+**Very Rare**
+
+* **Binoculars** Good for spying and seeing things far away
+
+**Unique**
+* **Teddy Bear** Gives off Heart Particles when held
+
+
+
