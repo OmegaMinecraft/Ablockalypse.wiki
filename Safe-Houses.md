@@ -7,6 +7,6 @@ Each safe house has a management GUI where you can keep track of all the items y
 # Raiding
 Safe houses can be raided when the owner is in game. This can be done with a Lockpick or a Crowbar. There are three doors available, each upgrade inproves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes to break in. (the LockSmith can break in in half the time)
 
-![](https://drive.google.com/file/d/1K4tqMNCug_MFKjxna-tFaFyt34XArLWJ/view?usp=sharing)
+![](https://drive.google.com/uc?export=view&id=1K4tqMNCug_MFKjxna-tFaFyt34XArLWJ/view?usp=sharing)
 
 
