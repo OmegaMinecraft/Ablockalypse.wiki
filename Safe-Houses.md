@@ -2,10 +2,11 @@ There are safe houses scattered throughout Greenfield, to claim one you need to 
 
 Once claimed you can start placing furniture, storage and any Boosts you have earned out in the world.
 
-Each safe house has a management GUI where you can keep track of all the items you have obtained and select ann boosts you wish to activate (only two can be activated at any time).
+Each safe house has a management GUI where you can keep track of all the items you have and select ann boosts you wish to activate (only two can be activated at any time).
 
 # Raiding
 Safe houses can be raided when the owner is in game. This can be done with a Lockpick or a Crowbar. There are three doors available, each upgrade inproves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes to break in. (the LockSmith can break in in half the time)
 
 ![](https://drive.google.com/file/d/1K4tqMNCug_MFKjxna-tFaFyt34XArLWJ/view?usp=sharing)
+
 
