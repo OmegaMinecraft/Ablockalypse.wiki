@@ -1,30 +1,52 @@
 **Food Items**
-* **Green Potato COMMON** Restores 1 Haunch Saturation 0.6 Poison effect 5 seconds 
-* **Cookies COMMON** Restores 1/2 Haunch Saturation 0.6
-* **Beef Jerky COMMON** Restores 1 Haunch Saturation 1.0 
-* **Rotten Egg COMMON** Restores 1 Haunch Saturation 0.6 
-* **Sour Milk UNCOMMON** Restores 1 Haunch Saturation 0.6 Poison effect 5 seconds (if recipe is found 3 Sour Milk makes 1 Cheese)
-* **Apple Core UNCOMMON** Restores 1 Haunch Saturation 1.2 
-* **Canned Beans UNCOMMON** Restores 2 Haunches Saturation 2.4 
-* **Expired Cereal UNCOMMON** Restores 2 Haunches Saturation 0.6 Hunger effect 30 seconds 
-* **Jar of Honey RARE** Restores 2 Haunches Saturation 1.2 
-* **Maple Syrup RARE** Restores 2 Haunches Saturation 2.4 
-* **Jam RARE** Restores 2 Haunches Saturation 2.4 
-* **Peanut Butter RARE** Restores 3 Haunches Saturation 2.4
-* **Moldy Bread VERY RARE** Restores 3 Haunches Saturation 0.6 Poison effect 5 seconds 
-* **Bird Meat VERY RARE** Restores 3 Haunches Saturation 2.4 
-* **Sandwich VERY RARE** Restores 4 Haunches Saturation 2.4 
-* **Energy Bar UNIQUE** Restores 4 Haunches Saturation 2.4 
-* **Soup UNIQUE** Restores 4 Haunches Saturation 2.4 
-* **Canned Tuna EPIC** Restores 5 Haunches Saturation 6.0 Regeneration 5 seconds and Absorbtion 120 seconds 
+**COMMON**
+* **Green Potato** Restores 1 Haunch Saturation 0.6 Poison effect 5 seconds 
+* **Cookies** Restores 1/2 Haunch Saturation 0.6
+* **Beef Jerky** Restores 1 Haunch Saturation 1.0 
+* **Rotten Egg** Restores 1 Haunch Saturation 0.6 
+
+**UNCOMMON**
+* **Sour Milk** Restores 1 Haunch Saturation 0.6 Poison effect 5 seconds (if recipe is found 3 Sour Milk makes 1 Cheese)
+* **Apple Core** Restores 1 Haunch Saturation 1.2 
+* **Canned Beans** Restores 2 Haunches Saturation 2.4 
+* **Expired Cereal** Restores 2 Haunches Saturation 0.6 Hunger effect 30 seconds
+
+**RARE**
+* **Jar of Honey** Restores 2 Haunches Saturation 1.2 
+* **Maple Syrup** Restores 2 Haunches Saturation 2.4 
+* **Jam** Restores 2 Haunches Saturation 2.4 
+* **Peanut Butter** Restores 3 Haunches Saturation 2.4
+
+**VERY RARE**
+* **Moldy Bread** Restores 3 Haunches Saturation 0.6 Poison effect 5 seconds 
+* **Bird Meat** Restores 3 Haunches Saturation 2.4 
+* **Sandwich** Restores 4 Haunches Saturation 2.4 
+
+**UNIQUE**
+* **Energy Bar** Restores 4 Haunches Saturation 2.4 
+* **Soup** Restores 4 Haunches Saturation 2.4 
+
+**EPIC**
+* **Canned Tuna** Restores 5 Haunches Saturation 6.0 Regeneration 5 seconds and Absorbtion 120 seconds 
 
 **Drinks**
-* **Water Bottle COMMON** Restores 2 Thirst
-* **Soda UNCOMMON** Restores 4 Thirst
-* **Fruit Juice UNCOMMON** Restores 6 Thirst
-* **Alcohol RARE** (Doesn't add to thirst, used to craft molotovs with junkmail) Restores 1/2 Haunch Saturation 0.6 Confusion and Hunger effect 15 seconds 
-* **Smoothie RARE** Restores 2 Thirst Damage Resistance 20 seconds
-* **Red Beef VERY RARE** Restores 2 Thirst Speed 20 seconds Increase Damage given 20 seconds
-* **Protein Shake VERY RARE** Restores 2 Thirst Damage Resistance 20 seconds
-* **Energy Drink UNIQUE** Restores 8 Thirst Speed 20 seconds
-* **Coffee EPIC** Restores 1 Thirst Increase Damage Given 20 seconds
+**COMMON**
+* **Water Bottle** Restores 2 Thirst
+
+**UNCOMMON**
+* **Soda** Restores 4 Thirst
+* **Fruit Juice** Restores 6 Thirst
+
+**RARE**
+* **Alcohol** (Doesn't add to thirst, used to craft molotovs with junkmail) Restores 1/2 Haunch Saturation 0.6 Confusion and Hunger effect 15 seconds 
+* **Smoothie** Restores 2 Thirst Damage Resistance 20 seconds
+
+**VERY RARE**
+* **Red Beef** Restores 2 Thirst Speed 20 seconds Increase Damage given 20 seconds
+* **Protein Shake** Restores 2 Thirst Damage Resistance 20 seconds
+
+**UNIQUE**
+* **Energy Drink** Restores 8 Thirst Speed 20 seconds
+
+**EPIC**
+* **Coffee** Restores 1 Thirst Increase Damage Given 20 seconds
