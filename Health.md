@@ -1,5 +1,5 @@
 # **Health Items**
-Used by right clicking
+(Used by right clicking)
 
 **Common**
 
@@ -10,7 +10,7 @@ Used by right clicking
 * **Cough Syrup** - Heals 2 Hearts
 * **Pills** - Heals 2 Hearts
 
-**These can also be used to heal others by shift right clicking**
+(These can also be used to heal others by shift right clicking)
 
 **Rare**
 
