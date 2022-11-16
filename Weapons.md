@@ -3,7 +3,7 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 # **Piercing Weapons**
 
 **Uncommon**
-* **Pitchfork** ![](https://drive.google.com/file/d/1vVspHDGUxzz03obZx1CHAjHbF_TcMZzo/view?usp=share_link) Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 3% Max Durability 185
+* **Pitchfork** ![](https://drive.google.com/uc?export=view&id=1vVspHDGUxzz03obZx1CHAjHbF_TcMZzo Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 3% Max Durability 185
 
 **Rare**
 * **Scrap Metal Spear** (Craftable using 3 Scrap metal and a Stick) Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 8% Max Durability 312
