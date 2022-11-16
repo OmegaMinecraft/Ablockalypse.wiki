@@ -12,25 +12,25 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 
 **Rare**
 
-* **Meat Clever** Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 250
-* **Fire Axe** (Requires 2 hands to use, slows player down when held) Attack Damage 7.0 Attack Speed 1.0 Crit Strike Chance 8% Max Durability 312
+* **Meat Clever** ![](https://drive.google.com/uc?export=view&id=1RBEiKp5dgSvuP4XzZSexiEj6HF9jf_Sv) Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 250
+* **Fire Axe** ![](https://drive.google.com/uc?export=view&id=1Q-gqPL62L_5dzRbE0Uj5O0HiG-198KnZ) (Requires 2 hands to use, slows player down when held) Attack Damage 7.0 Attack Speed 1.0 Crit Strike Chance 8% Max Durability 312
 
 **Very Rare**
 
-* **Machete** Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 312
-* **Hunting Knife** Attack Damage 6.0 Attack Speed 2.0 Crit Strike Chance 15% Max Durability 312
+* **Machete** ![](https://drive.google.com/uc?export=view&id=17OLobhNILf2OoKLms0iPlVvYjNlrNdOC) Attack Damage 6.0 Attack Speed 1.6 Crit Strike Chance 5% Max Durability 312
+* **Hunting Knife** ![](https://drive.google.com/uc?export=view&id=1DiNFOx4tnJPaMUHPAVNHu1iIzZu-VAmL) Attack Damage 6.0 Attack Speed 2.0 Crit Strike Chance 15% Max Durability 312
 
 **Epic**
 
-* **Katana** Attack Damage 7.0 Attack Speed 1.6 Crit Strike Chance 10% Max Durability 312
-* **Scythe** Attack Damage 7.0 Attack Speed 1.6 Crit Strike Chance 10% Max Durability 502
+* **Katana** ![](https://drive.google.com/uc?export=view&id=1b9_DSiOvjBuXSF6aXrYlZlU_1b3PDqa6) Attack Damage 7.0 Attack Speed 1.6 Crit Strike Chance 10% Max Durability 312
+* **Scythe** ![](https://drive.google.com/uc?export=view&id=1Cu52BwNGRdB9ZMbjfSuLKm3T3-E9do6E) Attack Damage 7.0 Attack Speed 1.6 Crit Strike Chance 10% Max Durability 502
 
 # **Blunt Weapons**
 
 **Common**
 
-* **2x4** Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
-* **Rolling Pin** Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 3% Max Durability 65
+* **2x4** ![](https://drive.google.com/uc?export=view&id=1adWYtPf5g3S9BAAb_DIYZxuvHVN4_RUz) Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
+* **Rolling Pin** ![](https://drive.google.com/uc?export=view&id=1fHWDrXFZc4cM16FfC3ImNM_wmNfWg47r) Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 3% Max Durability 65
 * **Cane** Attack Damage 2.0 Attack Speed 1.2 Crit Strike Chance 1% Max Durability 35
 * **Broom** Attack Damage 2.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
 * **Baseball Bat** Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 2% Max Durability 65
