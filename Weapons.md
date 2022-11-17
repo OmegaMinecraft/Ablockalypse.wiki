@@ -31,22 +31,22 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 
 * **2x4** ![](https://drive.google.com/uc?export=view&id=1adWYtPf5g3S9BAAb_DIYZxuvHVN4_RUz) Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
 * **Rolling Pin** ![](https://drive.google.com/uc?export=view&id=1fHWDrXFZc4cM16FfC3ImNM_wmNfWg47r) Attack Damage 3.0 Attack Speed 0.8 Crit Strike Chance 3% Max Durability 65
-* **Cane** Attack Damage 2.0 Attack Speed 1.2 Crit Strike Chance 1% Max Durability 35
-* **Broom** Attack Damage 2.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
-* **Baseball Bat** Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 2% Max Durability 65
+* **Cane** ![](https://drive.google.com/uc?export=view&id=1N6-Cu6CC9vBHfykM_SVGwIaMd606fTxs) Attack Damage 2.0 Attack Speed 1.2 Crit Strike Chance 1% Max Durability 35
+* **Broom** ![](https://drive.google.com/uc?export=view&id=1xvQzZQ9zQ2scljryNMvGY3tqsoy-9SpH) Attack Damage 2.0 Attack Speed 0.8 Crit Strike Chance 1% Max Durability 35
+* **Baseball Bat** ![](https://drive.google.com/uc?export=view&id=1Jd_0uGGmgoWxL_OYXuBv_egD07q4LP3v) Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 2% Max Durability 65
 
 **Uncommon**
 
-* **Crowbar** Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 1% Max Durability 185
-* **Claw Hammer** (also used for breaking glass) Attack Damage 4.0 Attack Speed 1.6 Crit Strike Chance 1% Max Durability 185
+* **Crowbar** ![](https://drive.google.com/uc?export=view&id=1HgmKapeGss17PT7i0ChyuR26Z7cxPRNz) Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 1% Max Durability 185 (Also used for breaking doors to raid a Safe House)
+* **Claw Hammer** ![](https://drive.google.com/uc?export=view&id=1rkz0BnDYfXurdE974kr1pgQWzmENu2WF) Attack Damage 4.0 Attack Speed 1.6 Crit Strike Chance 1% Max Durability 185 (also used for breaking glass)
 
 **Rare**
 
-* **Wrench** Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 2% Max Durability 250
+* **Wrench** ![](https://drive.google.com/uc?export=view&id=1BDXMexItHqePSXYcvjLIJCH7Bo0vXYiT) Attack Damage 4.0 Attack Speed 1.2 Crit Strike Chance 2% Max Durability 250
 
 **Epic**
 
-* **SledgeHammer** (Requires 2 hands to use, slows player down when held) Attack Damage 9.0 Attack Speed 0.6 Crit Strike Chance 5% Max Durability 502
+* **SledgeHammer** ![](https://drive.google.com/uc?export=view&id=1Kw0qB1ivg_C4YM0F7-JUZLbbbRalj_a9) (Requires 2 hands to use, slows player down when held) Attack Damage 9.0 Attack Speed 0.6 Crit Strike Chance 5% Max Durability 502
 
 # **Ranged**
 
@@ -56,9 +56,9 @@ There are 4 types of weapons in Ablockalypse. Piercing, Slashing, Blunt and Rang
 
 **Very Rare**
 
-* **Compound Bow** Attack Damage 5.0 Projectile Damage 30.0 Crit Strike Chance 30% Max Durability 312
-* **Molotov** (craftable using Alcohol and Junkmail) Radius of 5 Does fire damage for 5 seconds
+* **Compound Bow** ![](https://drive.google.com/uc?export=view&id=1HmJbRD5vxM_1tP7TO_i9Q8WRIIJGISmz) Attack Damage 5.0 Projectile Damage 30.0 Crit Strike Chance 30% Max Durability 312
+* **Molotov** ![](https://drive.google.com/uc?export=view&id=18mfQDOf1BD5lEnm2aNvRgclxqLTmeo1W) (craftable using Alcohol and Junkmail) Radius of 5 Does fire damage for 5 seconds
 
 **Unique**
 
-* **Recurve CrossBow** Attack Damage 5.0 Projectile Damage 50.0 Crit Strike Chance 20% Max Durability 312
+* **Recurve CrossBow** ![](https://drive.google.com/uc?export=view&id=1nXB_5AxV5MHM3Pk9oPoqN-NE7ExBMo3D) Attack Damage 5.0 Projectile Damage 50.0 Crit Strike Chance 20% Max Durability 312
