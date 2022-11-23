@@ -10,6 +10,6 @@ There are three doors available, you can upgrade the door in the Safe House Mana
 Safe houses can be raided when the owner is in game, once a player starts to break the door the owner will be notified and have the option to teleport to their Safe House to fight off the Raider (once the raid has begun it cannot be stopped). 
 You can start a raid by using a Lockpick or a Crowbar. 
 
-![](https://drive.google.com/uc?export=view&id=1K4tqMNCug_MFKjxna-tFaFyt34XArLWJ)
+![](https://drive.google.com/uc?export=view&id=1jtVxt55cBFWKmihygtIDpVP702g9DiXw
 
 
