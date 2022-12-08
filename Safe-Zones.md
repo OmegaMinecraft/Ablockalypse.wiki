@@ -4,5 +4,5 @@ You can only warp from a Safe Zone and must first find a Safe Zone in each distr
 
 All Safe Zones have a large red and white Radio Tower above them, and fences around the entrance. Simply walk onto the Yellow Square to automatically be teleported inside. To leave simple walk on the Red square which will teleport you back outside.
 
-![](https://drive.google.com/uc?export=view&id=1leSEQANGPtnvBdiOwswnMwgwh23LSJJ1/
+![](https://drive.google.com/uc?export=view&id=1leSEQANGPtnvBdiOwswnMwgwh23LSJJ1)
 
