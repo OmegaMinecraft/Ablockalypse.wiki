@@ -90,6 +90,8 @@
 
 **Unique**
 
-* **Riot Shield**  Block Power (Base stat) 75% Block Raiting (Base Stat) 50% Max Durability 512
+* **Riot Shield**  Block Power (Base stat) 75% Block Rating (Base stat) 50% Max Durability 512
+* **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 336 (Obtained through crafting)
+* **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 425 (Obtained through crafting)
 
 
