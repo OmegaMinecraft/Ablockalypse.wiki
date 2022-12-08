@@ -14,8 +14,9 @@ You can start a raid by using a Lockpick or a Crowbar on the Safe House door.
 
 If a raid is successful they have 10 minutes to loot the Safe House before it resets, it can only be claimed in that time by the Raider or the Original Owner.
 
-******Bunkers******
+# Bunkers
 For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items.
+You also receive a /sethome with your Bunker so remember to set it with /sethome safe then /home safe to tp directly to it.
 
 
 
