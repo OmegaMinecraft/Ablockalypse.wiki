@@ -1,5 +1,5 @@
 # **Health Items**
-(Used by right clicking)
+(Used by right clicking, shift right click to heal others)
 
 **Common**
 
