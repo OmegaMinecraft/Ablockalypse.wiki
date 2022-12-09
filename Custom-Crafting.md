@@ -14,6 +14,6 @@ As we're in Adventure mode normal crafting is disabled. Here is a list of all ou
 
 * **Sheet Metal Shield** Crafted using a Sheet Metal and 3 Sticks
 
-# Collection Recipes
+* **See Collections/Quests for Collection Recipes**
 
 * **Farmer Joe's Cheese* 3 Sour Milk
