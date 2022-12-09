@@ -13,3 +13,7 @@ As we're in Adventure mode normal crafting is disabled. Here is a list of all ou
 * **Plank Shield** Crafted using a Plank and 3 Sticks
 
 * **Sheet Metal Shield** Crafted using a Sheet Metal and 3 Sticks
+
+# Collection Recipes
+
+* **Farmer Joe's Cheese* 3 Sour Milk
