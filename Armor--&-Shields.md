@@ -94,4 +94,8 @@
 * **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 336 (Obtained through crafting)
 * **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 425 (Obtained through crafting)
 
+# **Other**
+
+* **Night Vision Goggles** ![](https://drive.google.com/uc?export=view&id=11x8YbHQJKTE7CRjF6NKQo_3lHas3Od_S) Armor +1 Max Durability 240 
+
 
