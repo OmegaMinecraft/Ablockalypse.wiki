@@ -8,7 +8,8 @@ Some of the items are needed to unlock areas to find other Collectible items, so
 * Charlie's Journal
 * Dan's Journal
 
-# **Toys** Can be placed in the Safe Houses/ Bunkers
+# **Toys** 
+(Can be placed in the Safe Houses/ Bunkers)
 * Bunny
 * Creeper
 * Pinwheel
