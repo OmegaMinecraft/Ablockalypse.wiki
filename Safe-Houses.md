@@ -1,10 +1,10 @@
-There are safe houses scattered throughout the PVP districts, to claim one you need to find a Safe House Key ![](https://drive.google.com/uc?export=view&id=1vXpUcWk4nNwyZK_e0X3qfneLQk8sZzZd) then shift hold right click the front door with it. (The compass also points towards the nearest unclaimed safe house.)
+There are safe houses scattered throughout the PVP districts, to claim one you need to find a Safe House Key ![](https://drive.google.com/uc?export=view&id=1vXpUcWk4nNwyZK_e0X3qfneLQk8sZzZd) then shift hold right click the front door with it. (The compass also points towards the nearest unclaimed safe house. See more info on it in Miscellaneous)
 
-Once claimed you can start placing furniture, storage and any Boosts you have earned out in the world.
+Once claimed a teleport will automatically be set to that safe house (use /safehouse) you can then start placing furniture, storage and any Trophies you have earned out in the world. If you are in a party all members of the party will have access to your safe house (not the teleport, use /party teleport. 
 
 Each safe house has a management GUI where you can select any boosts you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
 
-There are three doors available, you can upgrade the door in the Safe House Management menu using planks and sheet metal. Each upgrade inproves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes them to break in. (the LockSmith has a 25% reduction in the time it takes)
+There are three doors available, you can upgrade the door in the Safe House Management menu (or by clicking the front door) using planks and sheet metal. Each upgrade improves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes them to break in. (the LockSmith has a 25% reduction in the time it takes)
 
 Starter door can be broken into in 10 seconds, 5 Planks and 5 Sheet Metal are required to upgrade to the second door which takes 15 seconds to break and then 8 Planks and 8 Sheet Metal to upgrade to the final door which takes 20 seconds to break.
 
@@ -15,7 +15,12 @@ You can start a raid by using a Lockpick or a Crowbar on the Safe House door.
 If a raid is successful they have 10 minutes to loot the Safe House before it resets, it can only be claimed in that time by the Raider or the Original Owner.
 
 # Bunkers
-For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items.
+For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items (Trophies cannot be used in Bunkers)
+
+* **Safe Houses and Bunkers will be wiped after the owner has been inactive (not ingame) for 10 days.**
+
+
+
 
 
 
