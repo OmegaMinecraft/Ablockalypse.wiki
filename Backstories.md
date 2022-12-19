@@ -5,8 +5,7 @@ At the start of each run you will need to select a backstory, you do this by cli
 * **Private** - Does more damage
 * **Officer** - Reduction in damage taken
 * **Cook** - Raises effectiveness of all foods (increase each item by 1 on use)
-* **Spy** - Has Night Vision
-* **Tailor** - Only one that can repair armor (in their inventory)
+* **Tailor** - Only one that can repair armor (using /anvil)
 * **Repair Tech** - Only one that can repair items (in their inventory)
 
 **Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/) Available individually and with Ranks.
