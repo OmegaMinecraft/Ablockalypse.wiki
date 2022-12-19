@@ -28,5 +28,7 @@
 **Unique**
 * **Teddy Bear** Gives off Heart Particles when held and can be traded with merchants
 
+* **Compass** Used to find the nearest unclaimed safehouse, hold in right hand and click again for it to start pointing to the nearest one. (need to click it again after teleporting)
+
 
 
