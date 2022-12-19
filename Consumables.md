@@ -34,7 +34,7 @@
 (Requires Recipe to unlock)
 * **Cheese** ![](https://drive.google.com/uc?export=view&id=1cwQEhrcnJEpBl-EHkQ4Zkrp0_VcALDiR) Restores 3 Haunches Saturation 2.6
 * **Jacket Potato** ![](https://drive.google.com/uc?export=view&id=1feBnRMVXqrhKihEBJwRICtp2FUCtUn5p) Restores 4 Haunches Saturation 3.0
-* **Cereal Ball* ![](https://drive.google.com/uc?export=view&id=10YxhqbskD133CwbxpYV10sOFxX3xsgCL) Restores 4 Haunches Saturation 3.0
+* **Cereal Ball** ![](https://drive.google.com/uc?export=view&id=10YxhqbskD133CwbxpYV10sOFxX3xsgCL) Restores 4 Haunches Saturation 3.0
 * **PB&J Sandwich** ![](https://drive.google.com/uc?export=view&id=1a0jEH4MBGHzp0uJJ7iSt_MuBgZq7DgEa) Restores 4 Haunches Saturation 2.8
 
 
