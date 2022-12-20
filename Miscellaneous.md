@@ -30,5 +30,7 @@
 
 * **Compass** Used to find the nearest unclaimed safehouse, hold in right hand and click again for it to start pointing to the nearest one. (need to click it again after teleporting)
 
+* **Trophies** Can be found by completing quests, each trophy comes with a different boost (strength, speed etc) that can be accessed after placing the trophy in your safehouse using the house management menu (/housemanager or /hm).
+
 
 
