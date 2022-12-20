@@ -2,7 +2,7 @@ There are safe houses scattered throughout the PVP districts, to claim one you n
 
 Once claimed a teleport will automatically be set to that safe house (use /safehouse) you can then start placing furniture, storage and any Trophies you have earned out in the world. If you are in a party all members of the party will have access to your safe house (not the teleport, use /party teleport. 
 
-Each safe house has a management GUI where you can select any boosts you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
+Each safe house has a management menu (accessed using /housemanager or /hm) where you can select any trophies you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
 
 There are three doors available, you can upgrade the door in the Safe House Management menu (or by clicking the front door) using planks and sheet metal. Each upgrade improves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes them to break in. (the LockSmith has a 25% reduction in the time it takes)
 
