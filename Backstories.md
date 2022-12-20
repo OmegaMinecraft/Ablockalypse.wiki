@@ -6,7 +6,7 @@ At the start of each run you will need to select a backstory, you do this by cli
 * **Officer** - Reduction in damage taken
 * **Cook** - Raises effectiveness of all foods (increase each item by 1 on use)
 * **Tailor** - Only one that can repair armor (using /anvil)
-* **Repair Tech** - Only one that can repair items (in their inventory)
+* **Repair Tech** - Only one that can repair weapons (using /anvil)
 
 **Purchasable Backstories** Head to our [Store](https://buy.omegaminecraft.com/) Available individually and with Ranks.
 * **Veterinarian** - Starts with a wolf, only one that can tame wolves (only one wolf at a time, cannot have multiple)
