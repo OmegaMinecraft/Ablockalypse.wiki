@@ -1,7 +1,7 @@
 There are safe houses scattered throughout the PVP districts, to claim one you need to find a Safe House Key ![](https://drive.google.com/uc?export=view&id=1vXpUcWk4nNwyZK_e0X3qfneLQk8sZzZd) then shift hold right click the front door with it. (The compass also points towards the nearest unclaimed safe house. See more info on it in Miscellaneous)
 
 Once claimed a teleport will automatically be set to that safe house (use /safe) you can then start placing furniture, storage and any Trophies you have earned out in the world. If you are in a party all members of the party will have access to your safe house (not the teleport, use /party teleport.
-* **Storage items can only be placed once, they will vanish when broken**
+**Storage items can only be placed once, they will vanish when broken**
 
 Each safe house has a management menu (accessed using /housemanager or /hm) where you can select any trophies you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
 
