@@ -14,10 +14,12 @@ Starter door can be broken into in 10 seconds, 5 Planks and 5 Sheet Metal are re
 Safe houses can be raided when the owner is in game, once a player starts to break the door the owner will be notified and can teleport to their Safe House to fight off the Raider (once the raid has begun it cannot be stopped). 
 You can start a raid by using a Lockpick or a Crowbar on the Safe House door.
 
-If a raid is successful they have 10 minutes to loot the Safe House before it resets, it can only be claimed in that time by the Raider or the Original Owner.
+If a raid is successful the Raider has 10 minutes to loot the Safe House before it resets, it can only be claimed in that time by the Original Owner. After the 10 minutes are up it can be claimed by anyone.
 
 # Bunkers
-For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items (Trophies cannot be used in Bunkers)
+For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items (Trophies cannot be used in Bunkers).
+
+**Storage items can only be placed once, they will vanish when broken**
 
 * **Safe Houses and Bunkers will be wiped after the owner has been inactive (not ingame) for 10 days.**
 
