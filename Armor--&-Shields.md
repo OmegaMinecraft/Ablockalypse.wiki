@@ -1,5 +1,3 @@
-All armor has a variable characteristic, so it can be a few more or less than whats listed below. These are the base stats.
-
 # **Helmets**
 **Common**
 
