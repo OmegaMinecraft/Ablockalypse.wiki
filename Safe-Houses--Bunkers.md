@@ -20,6 +20,7 @@ If a raid is successful the Raider has 10 minutes to loot the Safe House, it can
 
 # Bunkers
 For those that prefer PVE we have added Bunkers, which are accessed through a door in each Safe Zone. They are claimed using the Safe House Key and cannot be raided. For this reason they are just a small space where you can add a few furniture/ storage items (Trophies cannot be used in Bunkers).
+To exit the Bunkers you can use /warp to access the Safe Zones.
 
 **Storage items can only be placed once, they will vanish when broken**
 
