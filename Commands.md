@@ -2,7 +2,7 @@ Here are some commands to help you survive the Ablockalypse.
 
 * /wiki - To bring up this Wiki
 * /feedback - To give any feedback to us
-* /stories - See all your previous story stats
+* /stories - See all your previous story stats (add a playername after to see stats for others)
 * /run - Shows your current survival time
 * /backstory - Shows the backstories available
 * /leaders - Brings up the leaderboards
@@ -12,6 +12,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /r - Replies to the last /msg received
 * /stuck - If you get stuck in an area with no way out, this should tp you out
 * /coords - Toggles the coords along the top of the screen on and off
+* /safehouse /bunker - Opens the house manager GUI
 
 # Party Commands
 * /party help - Shows all party commands
