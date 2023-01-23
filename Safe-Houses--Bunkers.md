@@ -4,13 +4,13 @@ Once claimed a teleport will automatically be set to that safe house (use /safe)
 
 **Storage items can only be placed once, they will vanish when broken**
 
-Each safe house has a management menu (accessed using /housemanager or /hm) where you can select any trophies you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
+Each safe house has a management menu (accessed using /safehouse) where you can select any trophies you wish to activate (only two can be activated at any time), upgrade the front door and also any furniture you might have bought.
 
 There are three doors available, you can upgrade the door in the Safe House Management menu (or by clicking the front door) using planks and sheet metal. Each upgrade improves the strength of the door and makes it harder for anyone that tries to raid your safe house by increasing the time it takes them to break in. (the LockSmith has a 25% reduction using a crowbar or 50% using a lockpick in the time it takes)
 
-Starter door can be broken into in 10 seconds.
-Next upgrade requires 5 Planks and 5 Sheet Metal, it will take a raider 15 seconds to break.
-Final upgrade requires 8 Planks and 8 Sheet Metal and will take a raider 20 seconds to break.
+Starter door can be broken into in 15 seconds.
+Next upgrade requires 5 Planks and 5 Sheet Metal, it will take a raider 30 seconds to break.
+Final upgrade requires 8 Planks and 8 Sheet Metal and will take a raider 45 seconds to break.
 
 # Raiding
 Safe houses can be raided when the owner is in game, once a player starts to break the door the owner will be notified and can teleport to their Safe House to fight off the Raider (once the raid has begun it won't stop if the owner leaves the server). 
