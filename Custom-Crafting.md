@@ -4,7 +4,7 @@ As we're in Adventure mode normal crafting is disabled. Here is a list of all ou
 
 * **Arrows** Crafted using Scrap metal, a Stick and Feather
 
-* **Molotov** ![](https://drive.google.com/uc?export=view&id=18mfQDOf1BD5lEnm2aNvRgclxqLTmeo1W) Crafted using Alcohol and Junkmail
+* **Molotov** ![](https://drive.google.com/uc?export=view&id=18mfQDOf1BD5lEnm2aNvRgclxqLTmeo1W) Crafted using Cooking Oil and Junkmail
 
 * **Plank** ![](https://drive.google.com/uc?export=view&id=1ZViwlDb44QI77xoI1D1Tvi_GYlulZt6y) Crafted using 32 Sticks
 
