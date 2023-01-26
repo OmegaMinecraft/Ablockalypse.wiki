@@ -8,7 +8,7 @@
 **Uncommon**
 
 * **Cough Syrup** ![](https://drive.google.com/uc?export=view&id=1f5aFW1Jv2sk8dmps7Lr1Lk0ajOEObkeP) Heals 2 Hearts
-* **Pills** ![](https://drive.google.com/uc?export=view&id=1ajwEwtBBd7RT8QqnJPpITeC01dj5kvcJ) Heals 2 Hearts
+* **Medicine** ![](https://drive.google.com/uc?export=view&id=1ajwEwtBBd7RT8QqnJPpITeC01dj5kvcJ) Heals 2 Hearts
 
 (These can also be used to heal others by shift right clicking)
 
