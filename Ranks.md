@@ -11,7 +11,7 @@
 * /ptime command to set the time of day for yourself
 
 **Survivor $50**
-* Access to Baller, Veterinarian, Survivalist, Free Runner, Gambler and Librarian
+* Access to Baller, Veterinarian, Survivalist, Free Runner, Looter and Librarian
 * Gold chat color
 * Set up party Tag and color
 * Set MOTD in party chat
