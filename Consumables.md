@@ -48,7 +48,7 @@
 * **Fruit Juice** ![](https://drive.google.com/uc?export=view&id=1lPCpDAKvn878V5vGvme8HAfhP3iyG7CQ) Restores 6 Thirst
 
 **Rare**
-* **Alcohol** ![](https://drive.google.com/uc?export=view&id=1BMWDCN0hNPqmQVX0YHSaRGWtqYaU3uyX) (Doesn't add to thirst, used to craft molotovs with junkmail) Restores 1/2 Haunch Saturation 0.6 Confusion and Hunger effect 15 seconds 
+* **Cooking Oil** (Doesn't add to thirst, used to craft molotovs with junkmail) Restores 1/2 Haunch Saturation 0.6 Confusion and Hunger effect 15 seconds 
 * **Smoothie** ![](https://drive.google.com/uc?export=view&id=101lWRaEko-C4Hv_JlbqCGJ--aTS-rXuH) Restores 2 Thirst Damage Resistance 20 seconds
 
 **Very Rare**
