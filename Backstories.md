@@ -14,4 +14,4 @@ At the start of each run you will need to select a backstory, you do this by cli
 * **Survivalist** - Starts with a 18 slot Backpack, Hunger and Thirst decreases slower
 * **Free Runner** - Reduced fall damage
 * **Librarian** - Sneaks quicker
-* **Gambler** - Increase of luck on mob drops
+* **Looter** - Increase of luck on mob drops
