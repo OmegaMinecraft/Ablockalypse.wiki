@@ -8,7 +8,7 @@ Level 5 - 25XP
 
 **Skills will reset after any death.**
 
-**ARCHER**
+# **Archer**
 Increases Power and Durability
 - Level 1 Power 1
 - Level 2 10% Chance to not lose Durability when used
@@ -16,7 +16,7 @@ Increases Power and Durability
 - Level 4 20% Chance to not lose Durability when used
 - Level 5 Power 2
 
-**ATHLETE**
+# **Athlete**
 Increases default Sprint Speed
 - Level 1 Increase 5%
 - Level 2 Increase 10%
@@ -24,7 +24,7 @@ Increases default Sprint Speed
 - Level 4 Increase 20%
 - Level 5 Increase 25%
 
-**BLOCKER**
+# **Blocker**
 Increases Durability on all Shields
 - Level 1 5% Chance to not lose Durability when used
 - Level 2 10% Chance to not lose Durability when used
@@ -32,7 +32,7 @@ Increases Durability on all Shields
 - Level 4 20% Chance to not lose Durability when used
 - Level 5 25% Chance to not lose Durability when used
 
-**BLUNT WEAPONS**
+# **Blunt Weapons**
 Increases damage dealt and Durability on all Blunt Weapons
 - Level 1 +1 Increase
 - Level 2 10% Chance to not lose Durability when used
@@ -40,7 +40,7 @@ Increases damage dealt and Durability on all Blunt Weapons
 - Level 4 20% Chance to not lose Durability when used
 - Level 5 +3 Increase
 
-**BOXER**
+# **Boxer**
 Increases default barehanded damage
 - Level 1 Increase 100% (1.9)
 - Level 2 Increase 175% (2.6)
@@ -48,7 +48,7 @@ Increases default barehanded damage
 - Level 4 Increase 325% (4.1)
 - Level 5 2Increase 400% (4.9)
 
-**CHEF**
+# **Chef**
 Increases hunger points received from food items. Unlocks Crafting Recipes
 - Level 1 1/2 Hunger point extra
 - Level 2 Unlock craftable Food recipes
@@ -56,7 +56,7 @@ Increases hunger points received from food items. Unlocks Crafting Recipes
 - Level 4 Hunger depletes slower
 - Level 5 1 1/2 Hunger point extra
 
-**DOCTOR**
+# **Doctor**
 Increases health points received from Health items. Unlocks Crafting Recipes
 - Level 1 1/2 Health point extra
 - Level 2 Unlock craftable Health recipes
@@ -64,7 +64,7 @@ Increases health points received from Health items. Unlocks Crafting Recipes
 - Level 4 1 Health point extra
 - Level 5 1 Health point extra when Healing others
 
-**FREERUNNER**
+# **Freerunner**
 Receive less damage from falling.
 - Level 1 1/2 Health point less damage
 - Level 2 1 Health Point less damage
@@ -72,7 +72,7 @@ Receive less damage from falling.
 - Level 4 2 Health Points less damage
 - Level 5 2 1/2 Health Points less damage
 
-**SHARP WEAPONS**
+# **Sharp Weapons**
 Increases damage dealt and Durability on all Sharp Weapons
 - Level 1 +1 Increase
 - Level 2 10% Chance to not lose Durability when used
@@ -80,7 +80,7 @@ Increases damage dealt and Durability on all Sharp Weapons
 - Level 4 20% Chance to not lose Durability when used
 - Level 5 +3 Increase
 
-**SOLDIER**
+# **Soldier**
 Increases default damage resistance
 - Level 1 5% Increase
 - Level 2 10% Increase
@@ -88,7 +88,7 @@ Increases default damage resistance
 - Level 4 20% Increase
 - Level 5 25% Increase
 
-**SPY**
+# **Spy**
 Decrease detection distance and Increase Sneak Speed
 - Level 1 Decreases detection from 5 to 4 blocks when crouched
 - Level 2 45% of Walking Speed when Sneaking
@@ -96,7 +96,7 @@ Decrease detection distance and Increase Sneak Speed
 - Level 4 60% of Walking Speed when Sneaking
 - Level 5 Decreases detection from 3 to 2 blocks when crouched
 
-**VETERINARIAN**
+# **Veterinarian**
 All things Wolf
 - Level 1 Ability to name your tamed Wolf (using /command)
 - Level 2 2/3 Chance of taming
