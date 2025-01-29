@@ -1,7 +1,7 @@
 **MISCELLANEOUS ITEMS**
 
 **COMMON**
-* <img src="https://lh3.googleusercontent.com/d/1Zxs3keqP8ER_i30y7aoQ5NHMxivOF-ka" > **Broken Bottle** - Used to Trade and Craft
+* <img src="https://lh3.googleusercontent.com/d/1Zxs3keqP8ER_i30y7aoQ5NHMxivOF-ka"> **Broken Bottle** - Used to Trade and Craft
 * ![](https://drive.google.com/uc?export=view&id=1_UGv487I-2UUEt_ycYpWrnh56v6CeMEA) **Broken Plate** - Used to Trade and Craft
 * ![](https://drive.google.com/uc?export=view&id=1N5EMscj6I3w2EDKTrY_MEU7TUsCxlQKj) **Crushed Can** - Used to Trade and Craft
 * ![](https://drive.google.com/uc?export=view&id=1cEAV8om0ZBFnECGyvL1TTbTBXBoUt2nG) **Egg Shell** - Used to Trade and Craft
