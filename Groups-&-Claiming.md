@@ -15,6 +15,7 @@ You MUST be in a group to claim.
 You can now team up with others by creating a group and inviting others to join you.
 Those in a group will share their claimblocks and can build together to survive the Ablockalypse! You will also have access to your own Group Chat and No PVP between Group members (very easy to accidentally hit each other when fighting a horde!)
 The Owner will also be able to tp all members in-game to where they are.
+
 - /ghelp - To see all group commands
 - /group create <group_name> - Creates a Group with the name given
 - /group invite <player_name> - Sends an invite to the named player
