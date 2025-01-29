@@ -35,7 +35,7 @@
 * **Jacket Potato** Restores 4 Hunger Points Saturation 3.0
 * **Cereal Ball** Restores 4 Hunger Points Saturation 3.0
 * **PB&J Sandwich** Restores 4 Hunger Points Saturation 3.0
-<img src="https://lh3.googleusercontent.com/d/1jEvUU9m7rGn4oNLo7gh4tRtV28NalHC8=s1000?authuser=0" >
+![](https://drive.google.com/uc?export=view&id=1Hp7dribUW1ZeK93IkVybiFLtW49JmC5J)
 
 
 # **DRINK ITEMS**
