@@ -11,9 +11,9 @@ You can purchase Skills using your XP which can be obtained from Quests. (You ne
 # **Archer**
 Increases Power and Durability
 - Level 1 - Power 1
-- Level 2 - 10% Chance to not lose Durability when used
+- Level 2 - 10% Chance of not losing Durability when used
 - Level 3 - Punch 1
-- Level 4 - 20% Chance to not lose Durability when used
+- Level 4 - 20% Chance of not losing Durability when used
 - Level 5 - Power 2
 
 # **Athlete**
@@ -26,18 +26,18 @@ Increases default Sprint Speed
 
 # **Blocker**
 Increases Durability on all Shields
-- Level 1 - 5% Chance to not lose Durability when used
-- Level 2 - 10% Chance to not lose Durability when used
-- Level 3 - 15% Chance to not lose Durability when used
-- Level 4 - 20% Chance to not lose Durability when used
-- Level 5 - 25% Chance to not lose Durability when used
+- Level 1 - 5% Chance of not losing Durability when used
+- Level 2 - 10% Chance of not losing Durability when used
+- Level 3 - 15% Chance of not losing Durability when used
+- Level 4 - 20% Chance of not losing Durability when used
+- Level 5 - 25% Chance of not losing Durability when used
 
 # **Blunt Weapons**
 Increases damage dealt and Durability on all Blunt Weapons
 - Level 1 - +1 Increase
-- Level 2 - 10% Chance to not lose Durability when used
+- Level 2 - 10% Chance of not losing Durability when used
 - Level 3 - +2 Increase
-- Level 4 - 20% Chance to not lose Durability when used
+- Level 4 - 20% Chance of not losing Durability when used
 - Level 5 - +3 Increase
 
 # **Boxer**
@@ -75,9 +75,9 @@ Receive less damage from falling.
 # **Sharp Weapons**
 Increases damage dealt and Durability on all Sharp Weapons
 - Level 1 - +1 Increase
-- Level 2 - 10% Chance to not lose Durability when used
+- Level 2 - 10% Chance of not losing Durability when used
 - Level 3 - +2 Increase
-- Level 4 - 20% Chance to not lose Durability when used
+- Level 4 - 20% Chance of not losing Durability when used
 - Level 5 - +3 Increase
 
 # **Soldier**
