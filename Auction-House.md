@@ -1,4 +1,4 @@
-Need to earn a few more Seeds? or maybe just make abit of space in your inventory? then why not sell some stuff at the Auction House!
+Need to earn a few more Seeds? or maybe just make a bit of space in your inventory? then why not sell some stuff at the Auction House!
 Each item you add will be available for others to purchase for 3 Hours (or until it is bought). Once sold you will be able to collect your seeds!
 
 - /auctionhouse or /ah - To open the Auction House
