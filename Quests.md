@@ -1,9 +1,6 @@
-There are Collectible items to be found throughout the world through Quests, the initial items can be found in the containers.
-
-Most Quest items connect to a Button somewhere in the world, it will have a sign saying which Quest item is needed for that Button. Some Buttons will give another item to continue the Quest or give an item that can be used. Some will teleport the player to a mini game that needs to be completed to receive the reward.
-
-There are also some NPC Quests, they will tell you what they need and what they will give in return.
-
-Exploration is key to the quests and the only way to find the locations.
-
-You will need to find them to know what they are.....sorry, no spoilers here.
+**Quest Scrolls**
+Quest scrolls can be found in containers throughout the world.
+To accept a Quest simply right click while holding it, this will move it to your **/Quests** menu where it will keep track of your progress.
+The default amount of Quests you can have active at one time is 3 (They cannot be the same Quest).
+Once you have completed a Quest it will automatically be removed.
+You can also cancel a Quest by opening your menu with /Quests and right clicking the one you wish to cancel.
