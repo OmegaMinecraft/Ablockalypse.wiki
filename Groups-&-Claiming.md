@@ -1,0 +1,21 @@
+# Claiming
+
+You can now claim an area, where you can build and store your items! You can also place a bed and set your respawn! (pretty handy if the Zombies get you!)
+You MUST be in a group to claim.
+
+**Certain areas and shops are protected and cannot be claimed. Please do not claim to intentionally block an area.**
+
+- /claim - then Right-click two opposite corners of the floor to form a square or rectangle
+- Claims are 5 blocks high (including the floor you clicked)
+- /seeclaims - Shows the outline of the claim for a limited amount of time
+- You can delete claims in the /group menu
+
+# Groups
+
+You can now team up with others by creating a group and inviting others to join you.
+Those in a group will share their claimblocks and can build together to survive the Ablockalypse!
+- /ghelp - To see all group commands.
+There are different permissions for those in a group:
+- **Owner** can break/place blocks, invite/kick/promote/demote member, change member permissions, access containers and claim/delete claims
+- **Co-owner** can break/place blocks, access containers, invite members and claim
+- **Member** can break/place blocks and access containers
