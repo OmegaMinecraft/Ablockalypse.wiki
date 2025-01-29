@@ -7,56 +7,57 @@
 * ![](https://drive.google.com/uc?export=view&id=1XuvjAJKHFIUPOcvt5Fi-u8LW3vpbo35L)**Rotten Egg** Restores 1 Hunger Point Saturation 0.6 
 
 **Uncommon**
-* **Sour Milk** ![](https://drive.google.com/uc?export=view&id=1DCZhmIy7OFBHbJqhm-Jm32J3l7RLyRzL) Restores 1 Hunger Point Saturation 0.6 Poison effect 5 seconds (if recipe is found 3 Sour Milk makes 1 Cheese)
-* **Apple Core** ![](https://drive.google.com/uc?export=view&id=1NYOQ6y2cwMc7OZTZepeE13VFpk3RiymQ) Restores 1 Hunger Point Saturation 1.2 
-* **Canned Beans** ![](https://drive.google.com/uc?export=view&id=1UGmkKz5oR-vrlHiolPEpQXbwupeED_Gt) Restores 2 Hunger Points Saturation 2.4 
-* **Expired Cereal** ![](https://drive.google.com/uc?export=view&id=1ZtGh8-BkNL3kQjkhs41d2WmIdYoZzXOQ) Restores 2 Hunger Points Saturation 0.6 Hunger effect 30 seconds
+* ![](https://drive.google.com/uc?export=view&id=1DCZhmIy7OFBHbJqhm-Jm32J3l7RLyRzL)**Sour Milk** Restores 1 Hunger Point Saturation 0.6 Poison effect 5 seconds (if recipe is found 3 Sour Milk makes 1 Cheese)
+* ![](https://drive.google.com/uc?export=view&id=1BsbIF8RJv9NlcMA8TvA2XatAOAN5XFD7)**Apple Core** Restores 1 Hunger Point Saturation 1.2 
+* ![](https://drive.google.com/uc?export=view&id=1W9CD3KgPlYCH5TISywRFgpEmPEUGeoaP)**Canned Beans** Restores 2 Hunger Points Saturation 2.4 
+* ![](https://drive.google.com/uc?export=view&id=1VYKA-JnllmFTFF6M6jIZNJG1N9SX7Bjr)**Expired Cereal** Restores 2 Hunger Points Saturation 0.6 Hunger effect 30 seconds
+* ![](https://drive.google.com/uc?export=view&id=1a5K-bmsQYp0Yw6pSVTcDOEb-RRyeQ8Qz)**Stale Donut** Restores 1 1/2 Hunger Points Saturation 0.6 Poison effect 5 seconds
 
 **Rare**
-* **Jar of Honey** ![](https://drive.google.com/uc?export=view&id=1Vti5SrjCwTwSz-T0rR3m82GDoaxvwXfN) Restores 2 Hunger Points Saturation 1.2 
-* **Maple Syrup** ![](https://drive.google.com/uc?export=view&id=1oZNX2_I3WQ9MUKBupSyEt34l3KKkmlFF) Restores 2 Hunger Points Saturation 2.4 
-* **Jam** ![](https://drive.google.com/uc?export=view&id=1bmnkq35fnH-qTXyTfr6F7x2XOGxwtZC9) Restores 2 Hunger Points Saturation 2.4 
-* **Peanut Butter** ![](https://drive.google.com/uc?export=view&id=1j8uAi-eObyIiArb3TJnkQGAGchkEKP3B) Restores 3 Hunger Points Saturation 2.4
+* ![](https://drive.google.com/uc?export=view&id=1NDzhu-dl5zuFLQ9TlBZKBXTcrDdfBUyQ)**Jar of Honey** Restores 2 Hunger Points Saturation 1.2 
+* ![](https://drive.google.com/uc?export=view&id=1jey7umvPNyzDew88kOeAaz4lcEnyTPwU)**Maple Syrup** Restores 2 Hunger Points Saturation 2.4 
+* ![](https://drive.google.com/uc?export=view&id=1nOZ_34sBphUhB2fJdYIXaU202G3e8fVA)**Jam** Restores 2 Hunger Points Saturation 2.4 
+* ![](https://drive.google.com/uc?export=view&id=1vfAmZsNnXbHnMnQz_zlTFSaexX_Nz-oI)**Peanut Butter** Restores 3 Hunger Points Saturation 2.4
+* ![](https://drive.google.com/uc?export=view&id=1dgkvlvRpjxZIFiKT2H5BVpk-iFC2BqHw)**Cooking Oil** (Used to craft molotovs) Restores 1/2 Hunger Point Saturation 0.6 Confusion and Hunger effect 15 seconds
 
 **Very Rare**
-* **Moldy Bread** ![](https://drive.google.com/uc?export=view&id=1P3oQpaBth6wWht6VvWTiYA5cZ5X6kEwZ) Restores 3 Hunger Points Saturation 0.6 Poison effect 5 seconds 
-* **Bird Meat** ![](https://drive.google.com/uc?export=view&id=1wdg-9TVcVJiNkNDCl0-MpsRe1fj2y9fQ) Restores 3 Hunger Points Saturation 2.4 
-* **Sandwich** ![](https://drive.google.com/uc?export=view&id=1q9cW6_HQBWZr4iqtoxJAu0hf_fAIGHmI) Restores 4 Hunger Points Saturation 2.4 
+* ![](https://drive.google.com/uc?export=view&id=1apWmef-Ae7WfSXCAfPBWYEZWN29MnbJX)**Moldy Bread** Restores 3 Hunger Points Saturation 0.6 Poison effect 5 seconds 
+* ![](https://drive.google.com/uc?export=view&id=1P0lMtzU_YspyAwx-clNoGHUAtrJIa6ly)**Sandwich** Restores 4 Hunger Points Saturation 2.4 
+
+**EPIC**
+* ![](https://drive.google.com/uc?export=view&id=1MfNFGK1A8TPmQmmNDDk8IyPku7In_IaQ)**Energy Bar** Restores 4 Hunger Points Saturation 2.4 
+* ![](https://drive.google.com/uc?export=view&id=1CTwiFZbvij3hAxcNOjLz37do-_F5Q00C)**Soup** Restores 4 Hunger Points Saturation 2.4
+* ![](https://drive.google.com/uc?export=view&id=1pVGf0Kfn-INQQw529pNheNlp6XeUIiOf)**Canned Tuna** Restores 5 Hunger Points Saturation 6.0 Regeneration 5 seconds and Absorbtion 120 seconds 
 
 **Unique**
-* **Energy Bar** ![](https://drive.google.com/uc?export=view&id=1ONcp1i3heKpa-ZROX9AP2qSbV1Tz7ujK) Restores 4 Hunger Points Saturation 2.4 
-* **Soup** ![](https://drive.google.com/uc?export=view&id=1WTSa1yf3fknrPsVXTMMLvzMvV4n_2_5T) Restores 4 Hunger Points Saturation 2.4 
-
-**Epic**
-* **Canned Tuna** ![](https://drive.google.com/uc?export=view&id=1hmc-9tJaKRy5-AXrgPEjzUS6c2eu6frh) Restores 5 Hunger Points Saturation 6.0 Regeneration 5 seconds and Absorbtion 120 seconds 
-
-**Unique**
-(Requires Recipe to unlock)
-* **Cheese** ![](https://drive.google.com/uc?export=view&id=1cwQEhrcnJEpBl-EHkQ4Zkrp0_VcALDiR) Restores 3 Hunger Points Saturation 2.6
-* **Jacket Potato** ![](https://drive.google.com/uc?export=view&id=1feBnRMVXqrhKihEBJwRICtp2FUCtUn5p) Restores 4 Hunger Points Saturation 3.0
-* **Cereal Ball** ![](https://drive.google.com/uc?export=view&id=10YxhqbskD133CwbxpYV10sOFxX3xsgCL) Restores 4 Hunger Points Saturation 3.0
-* **PB&J Sandwich** ![](https://drive.google.com/uc?export=view&id=1a0jEH4MBGHzp0uJJ7iSt_MuBgZq7DgEa) Restores 4 Hunger Points Saturation 2.8
+(Requires Chef Skill to unlock)
+* ![](https://drive.google.com/uc?export=view&id=1epWxStD7yI5T7lx_63KBwlJ-OWNsWjQw)**Cheese** Restores 3 Hunger Points Saturation 2.6
+* ![](https://drive.google.com/uc?export=view&id=12awLvPSj_5US7yqA-ePgcOzVwuoZFLK2)**Jacket Potato** Restores 4 Hunger Points Saturation 3.0
+* ![](https://drive.google.com/uc?export=view&id=1ojlVgNo6_EWBMgKWGoJKZE5hDjdv1loK)**Cereal Ball** Restores 4 Hunger Points Saturation 3.0
+* ![](https://drive.google.com/uc?export=view&id=1Juf4v7QNOEKPWU-H4LwcdukKvfPtosxD)**PB&J Sandwich** Restores 4 Hunger Points Saturation 3.0
 
 
 # **Drink Items**
 
 **Common**
-* **Water Bottle** ![](https://drive.google.com/uc?export=view&id=1OvXQiCtJVeaZoYy4YSkKmPVqYeRmBAsC) Restores 2 Thirst
+* ![](https://drive.google.com/uc?export=view&id=15l2E3ryi_zC74m86iSK8j9bsTFWouhxE)**Dirty Water** Restores 2 Thirst Points Poison effect 5 seconds
+* ![](https://drive.google.com/uc?export=view&id=1OvXQiCtJVeaZoYy4YSkKmPVqYeRmBAsC)**Water Bottle** Restores 3 Thirst Points
 
 **Uncommon**
-* **Soda** ![](https://drive.google.com/uc?export=view&id=139iPucaI3-NguBZxWi4VP6xHOwIvQOx7) Restores 4 Thirst
-* **Fruit Juice** ![](https://drive.google.com/uc?export=view&id=1lPCpDAKvn878V5vGvme8HAfhP3iyG7CQ) Restores 6 Thirst
+* ![](https://drive.google.com/uc?export=view&id=139iPucaI3-NguBZxWi4VP6xHOwIvQOx7)**Soda** Restores 4 Thirst Points
+* ![](https://drive.google.com/uc?export=view&id=1lPCpDAKvn878V5vGvme8HAfhP3iyG7CQ)**Fruit Juice** Restores 6 Thirst Points
 
-**Rare**
-* **Cooking Oil** (Doesn't add to thirst, used to craft molotovs with junkmail) Restores 1/2 Haunch Saturation 0.6 Confusion and Hunger effect 15 seconds 
-* **Smoothie** ![](https://drive.google.com/uc?export=view&id=101lWRaEko-C4Hv_JlbqCGJ--aTS-rXuH) Restores 2 Thirst Damage Resistance 20 seconds
+**Rare** 
+* ![](https://drive.google.com/uc?export=view&id=101lWRaEko-C4Hv_JlbqCGJ--aTS-rXuH)**Smoothie** Restores 2 Thirst Points Damage Resistance 20 seconds
 
 **Very Rare**
-* **Red Beef** ![](https://drive.google.com/uc?export=view&id=10JttnlzaldYPZvq6Gf5LPobjrzIze8Cb) Restores 2 Thirst Speed 20 seconds Increase Damage given 20 seconds
-* **Protein Shake** ![](https://drive.google.com/uc?export=view&id=1iOSGJDWdn3qXtx1Ojjq3j5iV59y8AzvX) Restores 2 Thirst Damage Resistance 20 seconds
-
-**Unique**
-* **Energy Drink** ![](https://drive.google.com/uc?export=view&id=1YNqqPML5F4Yd0gv0uBxiroTvY8VfcaBN) Restores 8 Thirst Speed 20 seconds
+* ![](https://drive.google.com/uc?export=view&id=1iOSGJDWdn3qXtx1Ojjq3j5iV59y8AzvX)**Protein Shake** Restores 2 Thirst Points Damage Resistance 20 seconds
 
 **Epic**
-* **Coffee** ![](https://drive.google.com/uc?export=view&id=1wdg_xg_OjAMJT2cUXJyoesXAz3FPu2Vg) Restores 1 Thirst Increase Damage Given 20 seconds
+* ![](https://drive.google.com/uc?export=view&id=1YNqqPML5F4Yd0gv0uBxiroTvY8VfcaBN)**Energy Drink** Restores 8 Thirst Points Speed 20 seconds
+* ![](https://drive.google.com/uc?export=view&id=1wdg_xg_OjAMJT2cUXJyoesXAz3FPu2Vg)**Coffee** Restores 1 Thirst Points Increase Damage Given 20 seconds
+* ![](https://drive.google.com/uc?export=view&id=10JttnlzaldYPZvq6Gf5LPobjrzIze8Cb)**Red Beef** Restores 2 Thirst Points Speed 20 seconds Increase Damage given 20 seconds
+
+**UNIQUE**
+* ![](https://drive.google.com/uc?export=view&id=1gsmyz2Z8g7HxOfvBCvdw75oAe5CK-Ygr)**Herbal Tea** Restores 2 Thirst Points 1 Health Point (Crafting Recipe: Herbal Teabag, Broken Bottle, 2x Dirty Water)
+* ![](https://drive.google.com/uc?export=view&id=101lWRaEko-C4Hv_JlbqCGJ--aTS-rXuH)**Weak Coffee** Restores 1 1/2 Thirst Points Increase Damage given 10 seconds (Crafting Recipe: 3x Coffee Beans, Broken Bottle, 2x Dirty Water)
