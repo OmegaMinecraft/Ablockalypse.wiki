@@ -65,7 +65,7 @@
 ![](https://drive.google.com/uc?export=view&id=1YZ_VpBkwOMV0jZy7CsFf72T5AphnYusp)
 
 # **Health Items**
-(Used by right clicking AND shift right click to heal others)
+(Shift right click to heal others)
 
 **COMMON**
 * **Vitamins** - Heals 1 Health point
