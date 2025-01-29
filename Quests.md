@@ -4,3 +4,5 @@ To accept a Quest simply right click while holding it, this will move it to your
 The default amount of Quests you can have active at one time is 3 (They cannot be the same Quest).
 Once you have completed a Quest it will automatically be removed.
 You can also cancel a Quest by opening your menu with /Quests and right clicking the one you wish to cancel.
+
+Most Quests will reward XP. Some will give additional rewards like Tags or Seeds.
