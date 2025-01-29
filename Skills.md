@@ -6,7 +6,7 @@ You can purchase Skills using your XP which can be obtained from Quests. (You ne
 - Level 4 - 20XP
 - Level 5 - 25XP
 
-**Skills will reset after any death.**
+**Skills will reset after death.**
 
 # **Archer**
 Increases Power and Durability
