@@ -42,6 +42,10 @@
 * **COMMON** **Hockey Shorts** - Armor +2 Max Durability 75
 * **COMMON** **Rain Boots** - Armor +1 Max Durability 80
 
+# **Other**
+
+* **UNIQUE** **Night Vision Goggles** - Armor +1 Max Durability 240 
+
 # **Shield**
 
 **UNIQUE**
