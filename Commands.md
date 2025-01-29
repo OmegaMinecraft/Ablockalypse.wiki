@@ -1,5 +1,6 @@
 Here are some commands to help you survive the Ablockalypse.
 
+# General Commands
 * /wiki - To bring up this Wiki
 * /menu - Opens the Menu that contains more information about the Server
 * /rules - Shows the rules for our server
