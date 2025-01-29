@@ -89,17 +89,17 @@ Increases default damage resistance
 - Level 5 - 25% Increase
 
 # **Spy**
-Decrease detection distance and Increase Sneak Speed
-- Level 1 - Decreases detection from 5 to 4 blocks when crouched
+Decrease detection distance and Increase Sneak/Crouch Speed
+- Level 1 - Decreases detection from 5 to 4 blocks when Sneaking
 - Level 2 - 45% of Walking Speed when Sneaking
-- Level 3 - Decreases detection from 4 to 3 blocks when crouched
+- Level 3 - Decreases detection from 4 to 3 blocks when Sneaking
 - Level 4 - 60% of Walking Speed when Sneaking
-- Level 5 - Decreases detection from 3 to 2 blocks when crouched
+- Level 5 - Decreases detection from 3 to 2 blocks when Sneaking
 
 # **Veterinarian**
 All things Wolf
 - Level 1 - Ability to name your tamed Wolf (using /command)
-- Level 2 - 2/3 Chance of taming (default is 1/3)
+- Level 2 - 2/3 Chance of taming (Increase from default 1/3)
 - Level 3 - +2 Wolf attack strength
 - Level 4 - +2 Hearts of Health for tamed Wolf
-- Level 5 - Ability to tame additional Wolf
+- Level 5 - Ability to tame additional Wolf (2 Max.All players can tame 1 Wolf)
