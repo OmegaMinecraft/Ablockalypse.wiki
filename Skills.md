@@ -10,96 +10,96 @@ Level 5 - 25XP
 
 # **Archer**
 Increases Power and Durability
-- Level 1 Power 1
-- Level 2 10% Chance to not lose Durability when used
-- Level 3 Punch 1
-- Level 4 20% Chance to not lose Durability when used
-- Level 5 Power 2
+- Level 1 - Power 1
+- Level 2 - 10% Chance to not lose Durability when used
+- Level 3 - Punch 1
+- Level 4 - 20% Chance to not lose Durability when used
+- Level 5 - Power 2
 
 # **Athlete**
 Increases default Sprint Speed
-- Level 1 Increase 5%
-- Level 2 Increase 10%
-- Level 3 Increase 15%
-- Level 4 Increase 20%
-- Level 5 Increase 25%
+- Level 1 - Increase 5%
+- Level 2 - Increase 10%
+- Level 3 - Increase 15%
+- Level 4 - Increase 20%
+- Level 5 - Increase 25%
 
 # **Blocker**
 Increases Durability on all Shields
-- Level 1 5% Chance to not lose Durability when used
-- Level 2 10% Chance to not lose Durability when used
-- Level 3 15% Chance to not lose Durability when used
-- Level 4 20% Chance to not lose Durability when used
-- Level 5 25% Chance to not lose Durability when used
+- Level 1 - 5% Chance to not lose Durability when used
+- Level 2 - 10% Chance to not lose Durability when used
+- Level 3 - 15% Chance to not lose Durability when used
+- Level 4 - 20% Chance to not lose Durability when used
+- Level 5 - 25% Chance to not lose Durability when used
 
 # **Blunt Weapons**
 Increases damage dealt and Durability on all Blunt Weapons
-- Level 1 +1 Increase
-- Level 2 10% Chance to not lose Durability when used
-- Level 3 +2 Increase
-- Level 4 20% Chance to not lose Durability when used
-- Level 5 +3 Increase
+- Level 1 - +1 Increase
+- Level 2 - 10% Chance to not lose Durability when used
+- Level 3 - +2 Increase
+- Level 4 - 20% Chance to not lose Durability when used
+- Level 5 - +3 Increase
 
 # **Boxer**
 Increases default barehanded damage
-- Level 1 Increase 100% (1.9)
-- Level 2 Increase 175% (2.6)
-- Level 3 Increase 250% (3.4)
-- Level 4 Increase 325% (4.1)
-- Level 5 2Increase 400% (4.9)
+- Level 1 - Increase 100% (1.9)
+- Level 2 - Increase 175% (2.6)
+- Level 3 - Increase 250% (3.4)
+- Level 4 - Increase 325% (4.1)
+- Level 5 - Increase 400% (4.9)
 
 # **Chef**
 Increases hunger points received from food items. Unlocks Crafting Recipes
-- Level 1 1/2 Hunger point extra
-- Level 2 Unlock craftable Food recipes
-- Level 3 1 Hunger point extra
-- Level 4 Hunger depletes slower
-- Level 5 1 1/2 Hunger point extra
+- Level 1 - 1/2 Hunger point extra
+- Level 2 - Unlock craftable Food recipes
+- Level 3 - 1 Hunger point extra
+- Level 4 - Hunger depletes slower
+- Level 5 - 1 1/2 Hunger point extra
 
 # **Doctor**
 Increases health points received from Health items. Unlocks Crafting Recipes
-- Level 1 1/2 Health point extra
-- Level 2 Unlock craftable Health recipes
-- Level 3 1/2 Health point extra when Healing others
-- Level 4 1 Health point extra
-- Level 5 1 Health point extra when Healing others
+- Level 1 - 1/2 Health point extra
+- Level 2 - Unlock craftable Health recipes
+- Level 3 - 1/2 Health point extra when Healing others
+- Level 4 - 1 Health point extra
+- Level 5 - 1 Health point extra when Healing others
 
 # **Freerunner**
 Receive less damage from falling.
-- Level 1 1/2 Health point less damage
-- Level 2 1 Health Point less damage
-- Level 3 1 1/2 Health Points less damage
-- Level 4 2 Health Points less damage
-- Level 5 2 1/2 Health Points less damage
+- Level 1 - 1/2 Health point less damage
+- Level 2 - 1 Health Point less damage
+- Level 3 - 1 1/2 Health Points less damage
+- Level 4 - 2 Health Points less damage
+- Level 5 - 2 1/2 Health Points less damage
 
 # **Sharp Weapons**
 Increases damage dealt and Durability on all Sharp Weapons
-- Level 1 +1 Increase
-- Level 2 10% Chance to not lose Durability when used
-- Level 3 +2 Increase
-- Level 4 20% Chance to not lose Durability when used
-- Level 5 +3 Increase
+- Level 1 - +1 Increase
+- Level 2 - 10% Chance to not lose Durability when used
+- Level 3 - +2 Increase
+- Level 4 - 20% Chance to not lose Durability when used
+- Level 5 - +3 Increase
 
 # **Soldier**
 Increases default damage resistance
-- Level 1 5% Increase
-- Level 2 10% Increase
-- Level 3 15% Increase
-- Level 4 20% Increase
-- Level 5 25% Increase
+- Level 1 - 5% Increase
+- Level 2 - 10% Increase
+- Level 3 - 15% Increase
+- Level 4 - 20% Increase
+- Level 5 - 25% Increase
 
 # **Spy**
 Decrease detection distance and Increase Sneak Speed
-- Level 1 Decreases detection from 5 to 4 blocks when crouched
-- Level 2 45% of Walking Speed when Sneaking
-- Level 3 Decreases detection from 4 to 3 blocks when crouched
-- Level 4 60% of Walking Speed when Sneaking
-- Level 5 Decreases detection from 3 to 2 blocks when crouched
+- Level 1 - Decreases detection from 5 to 4 blocks when crouched
+- Level 2 - 45% of Walking Speed when Sneaking
+- Level 3 - Decreases detection from 4 to 3 blocks when crouched
+- Level 4 - 60% of Walking Speed when Sneaking
+- Level 5 - Decreases detection from 3 to 2 blocks when crouched
 
 # **Veterinarian**
 All things Wolf
-- Level 1 Ability to name your tamed Wolf (using /command)
-- Level 2 2/3 Chance of taming
-- Level 3 +2 Wolf attack strength
-- Level 4 +2 Hearts of Health for tamed Wolf
-- Level 5 Ability to tame additional Wolf
+- Level 1 - Ability to name your tamed Wolf (using /command)
+- Level 2 - 2/3 Chance of taming
+- Level 3 - +2 Wolf attack strength
+- Level 4 - +2 Hearts of Health for tamed Wolf
+- Level 5 - Ability to tame additional Wolf
