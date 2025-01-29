@@ -54,7 +54,7 @@ Increases hunger points received from food items. Unlocks Crafting Recipes
 - Level 2 - Unlock craftable Food recipes
 - Level 3 - 1 Hunger point extra
 - Level 4 - Hunger bar goes down slower
-- Level 5 - 1 1/2 Hunger point extra
+- Level 5 - 1 1/2 Hunger points extra
 
 # **Doctor**
 Increases health points received from Health items. Unlocks Crafting Recipes
