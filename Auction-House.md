@@ -1,0 +1,6 @@
+Need to earn a few more Seeds? or maybe just make abit of space in your inventory? then why not sell some stuff at the Auction House!
+Each item you add will be available for others to purchase for 3 Hours (or until it is bought). Once sold you will be able to collect your seeds!
+
+- /auctionhouse or /ah - To open the Auction House
+- /ah sell <price> - Simply hold the item you wish to sell and type the command (i.e /ah sell 20)
+- To purchase an item simply click and confirm! **Purchased items will be added to your inventory automatically so be sure you have a free slot!**
