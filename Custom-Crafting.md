@@ -1,17 +1,37 @@
-As we're in Adventure mode normal crafting is disabled. Here is a list of all our custom crafts which are crafted in the 4 boxes top right of your inventory.
+You can only craft when in your claim or at a Safe Zone using **/craft**
 
-* **Scrap Metal Spear** ![](https://drive.google.com/uc?export=view&id=1KQvSn4iQBpO9fIGrcXeJlPUQFJG41oLj) Crafted using 3 Scrap metal and a Stick
-
+**ITEMS**
+* **Scrap Metal** Crafted using 2x Crushed Can and 2x Empty Can
 * **Arrows** Crafted using Scrap metal, a Stick and Feather
+* **Plank** Crafted using 16x Sticks
+* **Sheet Metal** Crafted using 16x Scrap Metal
+* **Fabric** Crafted using 16x Cloth
 
-* **Molotov** ![](https://drive.google.com/uc?export=view&id=18mfQDOf1BD5lEnm2aNvRgclxqLTmeo1W) Crafted using Cooking Oil and Junkmail
+**WEAPONS**
+* **Scrap Metal Spear** Crafted using 3x Scrap metal and a Stick
+* **Molotov** Crafted using Cooking Oil, Junkmail and Cloth
+* **Plank** Crafted using 16x Sticks
+* **Machete Bat** Crafted using Machete, Cricket Bat and 2x Duct Tape
+* **Oar Pin** Crafted using Oar, Rolling Pin and 2x Duct Tape
+* **Plate Spear** Crafted using 2x Broken Plates, Cane and Duct Tape
 
-* **Plank** ![](https://drive.google.com/uc?export=view&id=1ZViwlDb44QI77xoI1D1Tvi_GYlulZt6y) Crafted using 32 Sticks
+**SHIELDS**
+* **Plank Shield** Crafted using 4x Planks and 2x Sticks
+* **Sheet Metal Shield** Crafted using 3x Sheet Metal and 2x Scrap Metal
 
-* **Sheet Metal** ![](https://drive.google.com/uc?export=view&id=1Sdemij5tcps_a0FvFCQaH9fGL8J7x5_8) Crafted using 32 Scrap Metal
+**DRINKS**
+* **Herbal Tea** Crafted using Herbal Teabag, Broken Bottle, 2x Dirty Water
+* **Herbal Tea** Crafted using 3x Coffee Beans, Broken Bottle, 2x Dirty Water
 
-* **Plank Shield** Crafted using a Plank and 3 Sticks
+**UNLOCKED WITH CHEF SKILL**
+* **Cheese** Crafted using 2x Sour Milk
+* **Cereal Ball** Crafted using Maple Syrup and Expired Cereal
+* **Jacket Potato** Crafted using Green Potato and Cheese
+* **PB&J Sandwich** Crafted using Peanut butter, Jam and Moldy Bread
 
-* **Sheet Metal Shield** Crafted using a Sheet Metal and 3 Sticks
+**UNLOCKED WITH DOCTOR SKILL**
+* **Splint** Crafted using 4x Cloth and 2x Sticks
+* **Tourniquet** Crafted using Fabric and Cloth
+* **Bandaid** Crafted using Duct Tape and 2x Cloth
+* **Small Medkit** Crafted using 2x Vitamins and 2x Cloth
 
-* **See Quests for Collection Recipes**
