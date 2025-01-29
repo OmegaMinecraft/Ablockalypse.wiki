@@ -14,7 +14,19 @@ You MUST be in a group to claim.
 
 You can now team up with others by creating a group and inviting others to join you.
 Those in a group will share their claimblocks and can build together to survive the Ablockalypse!
-- /ghelp - To see all group commands.
+- /ghelp - To see all group commands
+- /group create <group_name> - Creates a Group with the name given
+- /group invite <player_name> - Sends an invite to the named player
+- /group uninvite <player_name> - Uninvite the named player
+- /group - To open your Group menu
+- /group invites - Checks for any invites
+- /group accept <group_name> - Accepts the invite from that group
+- /group list - Lists members of the group
+- /group leave - Leaves the group
+- /group kick <player_name> - Kicks named player from the group
+- /group promote <player_name> - Promotes named player
+- /group demote <player_name> - Demotes named player
+- /group transfer <player_name> - Transfers the group to named player
 
 There are different permissions for those in a group:
 - **Owner** can break/place blocks, invite/kick/promote/demote member, change member permissions, access containers and claim/delete claims
