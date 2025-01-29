@@ -49,10 +49,6 @@
 * **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 336 (Crafting Recipe: 4x Planks and 2x Sticks)
 * **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 425 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
 
-# **Other**
-
-* **UNIQUE** **Night Vision Goggles** - Armor +1 Max Durability 240 
-
 # **Weapons**
 
 There are 3 types of weapons in Ablockalypse. Blunt, Sharp and Ranged. These are the base stats for each weapon.
