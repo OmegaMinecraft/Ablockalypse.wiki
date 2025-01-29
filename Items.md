@@ -120,3 +120,9 @@
 
 **UNIQUE**
 * **Teddy Bear** - Gives off Heart Particles when held to show you're friendly :) (PLEASE NOTE: Not everyone is friendly, trust at your own risk!)
+
+# **Backpacks**
+There are 3 Backpacks that can be found.
+- Blue Backpack 9 slots
+- Green Backpack has 18 Slots
+- Red Backpack has 27 slots
