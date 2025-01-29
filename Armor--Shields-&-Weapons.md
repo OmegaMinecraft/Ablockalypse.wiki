@@ -3,7 +3,7 @@
 **American Footballer Set**
 * **RARE** **Football Helmet** Armor +1 Armor Toughness +2 Max Durability 55
 * **RARE** **Football Shoulder Pads** Armor +5 Max Durability 112
-* **UNCOMMON **Football Pants** Armor +2 Max Durability 80
+* **UNCOMMON** **Football Pants** Armor +2 Max Durability 80
 * **COMMON** **Running Shoes** Armor +1 Max Durability 65
 
 **Builder Set**
