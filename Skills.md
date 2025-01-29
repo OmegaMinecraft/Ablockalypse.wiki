@@ -65,7 +65,7 @@ Increases health points received from Health items. Unlocks Crafting Recipes
 - Level 5 - 1 Health point extra when Healing others
 
 # **Freerunner**
-Receive less damage from falling.
+Receive less damage from falling
 - Level 1 - 1/2 Health point less damage
 - Level 2 - 1 Health Point less damage
 - Level 3 - 1 1/2 Health Points less damage
