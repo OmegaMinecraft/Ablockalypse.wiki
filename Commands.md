@@ -1,6 +1,7 @@
 Here are some commands to help you survive the Ablockalypse.
 
 * /wiki - To bring up this Wiki
+* /menu - Opens the Menu that contains more information about the Server
 * /rules - Shows the rules for our server
 * /ignore [playername] - Stops showing you the messages from that player  
 * /msg [playername] - Sends a private message to the player
