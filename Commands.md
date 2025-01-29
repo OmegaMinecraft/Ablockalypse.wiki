@@ -1,33 +1,26 @@
 Here are some commands to help you survive the Ablockalypse.
 
 * /wiki - To bring up this Wiki
-* /feedback - To give any feedback to us
-* /stories - See all your previous story stats (add a playername after to see stats for others)
-* /run - Shows your current survival time
-* /backstory - Shows the backstories available
-* /leaders - Brings up the leaderboards
 * /rules - Shows the rules for our server
 * /ignore [playername] - Stops showing you the messages from that player  
 * /msg [playername] - Sends a private message to the player
 * /r - Replies to the last /msg received
 * /stuck - If you get stuck in an area with no way out, this should tp you out
 * /coords - Toggles the coords along the top of the screen on and off
-* /safehouse /bunker - Opens the house manager GUI
+* /map - Brings up the link to our interactive Map
+* /graceperiod cancel - After death you will have a 2 minute grace period (NO PVP) this command will cancel it
+* /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 10 minute cooldown after use
+* /sit - For those times where you just want to sit back and enjoy the carnage
+* /craft - To craft items. Can only be used in your claims and the Safe Zones
+* /skills - Opens the Skills menu
+* /auctionhouse or /ah - Opens the Auction House
+* /ah sell <price> - Hold the item you wish to sell in the Auction and run this command (i.e /ah sell 20)
+* /group - Brings up your Group Menu
+* /quests - See which Quests you currently have active
+* /ghelp - Brings up a list of all Group commands
+* /claim - Allows you to claim an area
+* /seeclaims - Shows an outline of your claim for a limited amount of time
 
-# Party Commands
-* /party help - Shows all party commands
-* /party create [name] - Creates a party
-* /party rename [name] - Rename your party
-* /party leave - Leaves the current party
-* /party invite [playername] - Invites a player to your party
-* /party accept [party] - Accept a party request
-* /party deny [party] - Denies a party request
-* /party chat - Toggles party chat on and off
-* /party teleport - Sends a request to all party members to tp to the party leader
-* /party kick [playername] - Kicks the player from your party
-* /party info [party] - Shows the parties information
-* /party list [page] Lists all the current parties in game
-* /party desc [description] - Adds a description of your party
 
 # Rank / Store bought Commands
 * /Colors - Shows whats colors and color codes can be used in chat
@@ -36,7 +29,4 @@ Here are some commands to help you survive the Ablockalypse.
 * /delhome [name] - Deletes last set home
 * /pweather (weather) - Set your own weather (only effects you)
 * /ptime (time) - Set the time of day (run command again to change) (only effects you)
-* /party tage [tage] - Set a Tag for public chat (3 letters)
-* /party color [color] - Pick a party name/ Tag color
-* /party motd [message] - Daily message to party members
 
