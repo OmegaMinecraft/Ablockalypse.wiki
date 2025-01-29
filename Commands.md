@@ -23,7 +23,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /seeclaims - Shows an outline of your claim for a limited amount of time
 
 
-# Rank / Store bought Commands
+# Rank Commands
 * /Colors - Shows whats colors and color codes can be used in chat
 * /sethome [name] - Can set home every hour (replaces previous set home)
 * /home [name] - Teleports you to where you last set home
