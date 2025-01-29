@@ -53,7 +53,7 @@ Increases hunger points received from food items. Unlocks Crafting Recipes
 - Level 1 - 1/2 Hunger point extra
 - Level 2 - Unlock craftable Food recipes
 - Level 3 - 1 Hunger point extra
-- Level 4 - Hunger depletes slower
+- Level 4 - Hunger bar goes down slower
 - Level 5 - 1 1/2 Hunger point extra
 
 # **Doctor**
@@ -99,7 +99,7 @@ Decrease detection distance and Increase Sneak Speed
 # **Veterinarian**
 All things Wolf
 - Level 1 - Ability to name your tamed Wolf (using /command)
-- Level 2 - 2/3 Chance of taming
+- Level 2 - 2/3 Chance of taming (default is 1/3)
 - Level 3 - +2 Wolf attack strength
 - Level 4 - +2 Hearts of Health for tamed Wolf
 - Level 5 - Ability to tame additional Wolf
