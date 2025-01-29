@@ -102,4 +102,4 @@ All things Wolf
 - Level 2 - 2/3 Chance of taming (Increase from default 1/3)
 - Level 3 - +2 Wolf attack strength
 - Level 4 - +2 Hearts of Health for tamed Wolf
-- Level 5 - Ability to tame additional Wolf (2 Max.All players can tame 1 Wolf)
+- Level 5 - Ability to tame additional Wolf (2 Max. All players can tame 1 Wolf)
