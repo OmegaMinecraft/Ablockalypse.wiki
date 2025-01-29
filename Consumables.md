@@ -1,4 +1,4 @@
-# **FOOD ITEMS**
+# **Food Items**
 
 **COMMON**
 * **Green Potato** Restores 1 Hunger Point Saturation 0.6 Poison effect 5 seconds 
@@ -38,7 +38,7 @@
 ![](https://drive.google.com/uc?export=view&id=1Hp7dribUW1ZeK93IkVybiFLtW49JmC5J)
 
 
-# **DRINK ITEMS**
+# **Drink Items**
 
 **COMMON**
 * **Dirty Water** Restores 2 Thirst Points Poison effect 5 seconds
@@ -64,7 +64,7 @@
 * **Weak Coffee** Restores 1 1/2 Thirst Points Increase Damage given 10 seconds (Crafting Recipe: 3x Coffee Beans, Broken Bottle, 2x Dirty Water)
 ![](https://drive.google.com/uc?export=view&id=1YZ_VpBkwOMV0jZy7CsFf72T5AphnYusp)
 
-# **HEALTH ITEMS**
+# **Health Items**
 (Used by right clicking AND shift right click to heal others)
 
 **COMMON**
