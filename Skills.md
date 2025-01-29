@@ -89,7 +89,7 @@ Increases default damage resistance
 - Level 5 - 25% Increase
 
 # **Spy**
-Decrease detection distance and Increase Sneak/Crouch Speed
+Decrease detection distance and Increase Sneak/ Crouch Speed
 - Level 1 - Decreases Zombie detection from 5 to 4 blocks when Sneaking
 - Level 2 - 45% of Walking Speed when Sneaking
 - Level 3 - Decreases Zombie detection from 4 to 3 blocks when Sneaking
