@@ -1,4 +1,4 @@
-# **Food Items**
+# **FOOD ITEMS**
 
 **COMMON**
 * ![](https://drive.google.com/uc?export=view&id=13So3R90KwUaUU_5jIwOhEbegc1nTBRtY)**Green Potato** Restores 1 Hunger Point Saturation 0.6 Poison effect 5 seconds 
