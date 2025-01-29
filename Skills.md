@@ -1,10 +1,10 @@
 You can now customise your survival experience with Skills.
 You can purchase Skills using your XP which can be obtained from Quests. (You need to purchase them in order)
-Level 1 - 5XP
-Level 2 - 10XP
-Level 3 - 15XP
-Level 4 - 20XP
-Level 5 - 25XP
+- Level 1 - 5XP
+- Level 2 - 10XP
+- Level 3 - 15XP
+- Level 4 - 20XP
+- Level 5 - 25XP
 
 **Skills will reset after any death.**
 
