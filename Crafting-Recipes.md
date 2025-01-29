@@ -21,7 +21,7 @@ You can only craft when in your claim or at a Safe Zone using **/craft**
 
 **DRINKS**
 * **Herbal Tea** Crafted using Herbal Teabag, Broken Bottle, 2x Dirty Water
-* **Herbal Tea** Crafted using 3x Coffee Beans, Broken Bottle, 2x Dirty Water
+* **Weak Coffee** Crafted using 3x Coffee Beans, Broken Bottle, 2x Dirty Water
 
 **UNLOCKED WITH CHEF SKILL**
 * **Cheese** Crafted using 2x Sour Milk
