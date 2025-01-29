@@ -90,11 +90,11 @@ Increases default damage resistance
 
 # **Spy**
 Decrease detection distance and Increase Sneak/Crouch Speed
-- Level 1 - Decreases detection from 5 to 4 blocks when Sneaking
+- Level 1 - Decreases Zombie detection from 5 to 4 blocks when Sneaking
 - Level 2 - 45% of Walking Speed when Sneaking
-- Level 3 - Decreases detection from 4 to 3 blocks when Sneaking
+- Level 3 - Decreases Zombie detection from 4 to 3 blocks when Sneaking
 - Level 4 - 60% of Walking Speed when Sneaking
-- Level 5 - Decreases detection from 3 to 2 blocks when Sneaking
+- Level 5 - Decreases Zombie detection from 3 to 2 blocks when Sneaking
 
 # **Veterinarian**
 All things Wolf
