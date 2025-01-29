@@ -123,6 +123,6 @@
 
 # **Backpacks**
 There are 3 Backpacks that can be found.
-- Blue Backpack 9 slots
+- Blue Backpack has 9 slots
 - Green Backpack has 18 Slots
 - Red Backpack has 27 slots
