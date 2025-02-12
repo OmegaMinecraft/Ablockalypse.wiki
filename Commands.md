@@ -11,7 +11,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /coords - Toggles the coords along the top of the screen on and off
 * /map - Brings up the link to our interactive Map
 * /graceperiod cancel - After death you will have a 2 minute grace period (NO PVP) this command will cancel it
-* /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 10 minute cooldown after use
+* /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 5 minute cooldown after use
 * /sit - For those times where you just want to sit back and enjoy the carnage
 * /craft - To craft items. Can only be used in your claims and the Safe Zones
 * /skills - Opens the Skills menu
