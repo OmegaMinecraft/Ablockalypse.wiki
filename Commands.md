@@ -7,19 +7,29 @@ Here are some commands to help you survive the Ablockalypse.
 * /ignore [playername] - Stops showing you the messages from that player  
 * /msg [playername] - Sends a private message to the player
 * /r - Replies to the last /msg received
-* /stuck - If you get stuck in an area with no way out, this should tp you out
-* /coords - Toggles the coords along the top of the screen on and off
 * /map - Brings up the link to our interactive Map
 * /graceperiod cancel - After death you will have a 2 minute grace period (NO PVP) this command will cancel it
 * /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 5 minute cooldown after use
 * /sit - For those times where you just want to sit back and enjoy the carnage
-* /craft - To craft items. Can only be used in your claims and the Safe Zones
+* /craft - To craft items. Can only be used in the Safe Zones
 * /skills - Opens the Skills menu
 * /auctionhouse or /ah - Opens the Auction House
 * /ah sell <price> - Hold the item you wish to sell in the Auction and run this command (i.e /ah sell 20)
-* /group - Brings up your Group Menu
 * /quests - See which Quests you currently have active
+* /group - Brings up your Group Menu
 * /ghelp - Brings up a list of all Group commands
+* /group create <group_name>
+* /group invite <player_name> 
+* /group uninvite <player_name>
+* /group - Opens your Group menu
+* /group invites - Check your invites 
+* /group accept <group_name> - To accept an invite 
+* /group list - To list members of your group 
+* /group leave - To leave the group 
+* /group kick <player_name> - Kick a member from your group 
+* /group promote <player_name> - To promote player
+* /group demote <player_name> - Demotes player
+* /group transfer <player_name> - Transfer group to someone else 
 * /claim - Allows you to claim an area
 * /seeclaims - Shows an outline of your claim for a limited amount of time
 
