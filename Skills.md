@@ -1,5 +1,5 @@
 You can now customise your survival experience with Skills.
-You can purchase Skills using your XP which can be obtained from Quests. (You need to purchase them in order)
+You can purchase Skills using your XP which can be obtained from Quests and zombies have a chance of dropping a small amount. (You need to purchase them in order)
 - Level 1 - 5XP
 - Level 2 - 10XP
 - Level 3 - 15XP
@@ -8,7 +8,7 @@ You can purchase Skills using your XP which can be obtained from Quests. (You ne
 
 **Skills will reset after death.**
 
-# **Archer**
+# **Archer** (Compound Bow ONLY)
 Increases Power and Durability
 - Level 1 - Power 1
 - Level 2 - 10% Chance of not losing Durability when used
@@ -34,19 +34,19 @@ Increases Durability on all Shields
 
 # **Blunt Weapons**
 Increases damage dealt and Durability on all Blunt Weapons
-- Level 1 - +1 Increase
+- Level 1 - +1 Increase of damage dealt
 - Level 2 - 10% Chance of not losing Durability when used
-- Level 3 - +2 Increase
+- Level 3 - +2 Increase of damage dealt
 - Level 4 - 20% Chance of not losing Durability when used
-- Level 5 - +3 Increase
+- Level 5 - +3 Increase of damage dealt
 
 # **Boxer**
-Increases default barehanded damage
-- Level 1 - Increase 100% (1.9)
-- Level 2 - Increase 175% (2.6)
-- Level 3 - Increase 250% (3.4)
-- Level 4 - Increase 325% (4.1)
-- Level 5 - Increase 400% (4.9)
+Increases default barehanded damage (default is 0.94)
+- Level 1 - +1 Increase of damage dealt
+- Level 2 - +2 Increase of damage dealt
+- Level 3 - +3 Increase of damage dealt
+- Level 4 - +4 Increase of damage dealt
+- Level 5 - +5 Increase of damage dealt
 
 # **Chef**
 Increases hunger points received from food items. Unlocks Crafting Recipes
@@ -63,6 +63,7 @@ Increases health points received from Health items. Unlocks Crafting Recipes
 - Level 3 - 1/2 Health point extra when Healing others
 - Level 4 - 1 Health point extra
 - Level 5 - 1 Health point extra when Healing others
+The animation will still look the same when healing others, you just won't receive the health points.
 
 # **Freerunner**
 Receive less damage from falling
@@ -74,11 +75,11 @@ Receive less damage from falling
 
 # **Sharp Weapons**
 Increases damage dealt and Durability on all Sharp Weapons
-- Level 1 - +1 Increase
+- Level 1 - +1 Increase of damage dealt
 - Level 2 - 10% Chance of not losing Durability when used
-- Level 3 - +2 Increase
+- Level 3 - +2 Increase of damage dealt
 - Level 4 - 20% Chance of not losing Durability when used
-- Level 5 - +3 Increase
+- Level 5 - +3 Increase of damage dealt
 
 # **Soldier**
 Increases default damage resistance
@@ -98,8 +99,8 @@ Decrease detection distance and Increase Sneak/ Crouch Speed
 
 # **Veterinarian**
 All things Wolf
-- Level 1 - Ability to name your tamed Wolf (using /command)
+- Level 1 - Ability to name your tamed Wolf (using /name - while looking at the tamed wolf)
 - Level 2 - 2/3 Chance of taming (Increase from default 1/3)
 - Level 3 - +2 Wolf attack strength
 - Level 4 - +2 Hearts of Health for tamed Wolf
-- Level 5 - Ability to tame additional Wolf (2 Max. All players can tame 1 Wolf)
+- Level 5 - Ability to tame additional Wolf (3 Max. Default is 1 Wolf per player)
