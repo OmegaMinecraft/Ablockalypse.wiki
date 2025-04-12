@@ -11,7 +11,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /graceperiod cancel - After death you will have a 2 minute grace period (NO PVP) this command will cancel it
 * /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 5 minute cooldown after use
 * /sit - For those times where you just want to sit back and enjoy the carnage
-* /craft - To craft items. Can only be used in the Safe Zones
+* /craft - To craft items
 * /skills - Opens the Skills menu
 * /auctionhouse or /ah - Opens the Auction House
 * /ah sell <price> - Hold the item you wish to sell in the Auction and run this command (i.e /ah sell 20)
@@ -19,6 +19,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /group - Brings up your Group Menu
 * /ghelp - Brings up a list of all Group commands
 * /group create <group_name>
+* /group chat <message> - Sends the massage only to your Group Members
 * /group invite <player_name> 
 * /group uninvite <player_name>
 * /group - Opens your Group menu
