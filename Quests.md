@@ -1,4 +1,5 @@
 **Quest Scrolls**
+
 Quest scrolls can be found in containers throughout the world.
 To accept a Quest simply right click while holding it, this will move it to your **/Quests** menu where it will keep track of your progress.
 
