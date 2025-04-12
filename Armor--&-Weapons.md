@@ -1,6 +1,6 @@
 # **Armor**
 
-**Helmets**
+**HELMETS**
 
 * **COMMON** **Bicycle Helmet** - Armor +1 Max Durability 55
 * **UNCOMMON** **Construction Hat** - Armor +2 Max Durability 77
@@ -10,7 +10,7 @@
 * **EPIC** **Tactical Helmet** - Armor +2 Armor Toughness +2 Max Durability 275
 * **EPIC** **Riot Helmet** - Armor +3 Armor Roughness +2 Max Durability 350
 
-**Chestplates**
+**CHESTPLATES**
 
 * **COMMON** **Life Jacket** - Armor +3 Max Durability 80
 * **COMMON** **Hi-Vis Vest** - Armor +3 Max Durability 80
@@ -20,7 +20,7 @@
 * **VERY RARE** **Bullet Proof Vest** - Armor +6 Armor Toughness +2 Max Durability 240
 * **EPIC** **Tactical Vest** - Armor +8 Armor Toughness +2 Max Durability 528
 
-**Leggings**
+**LEGGINGS**
 
 * **COMMON** **Hockey Shorts** - Armor +2 Max Durability 75
 * **UNCOMMON** **Football Pants** - Armor +2 Max Durability 80
@@ -30,7 +30,7 @@
 * **EPIC** **Police Pants** - Armor +6 Armor Toughness +2 Max Durability 475
 * **EPIC** **Tactical Pants** - Armor +6 Armor Toughness +2 Max Durability 495
 
-**Boots**
+**BOOTS**
 
 * **COMMON** **Running Shoes** - Armor +1 Max Durability 65
 * **COMMON** **Rain Boots** - Armor +1 Max Durability 80
@@ -40,22 +40,22 @@
 * **EPIC** **Patrol Boots** - Armor +3 Armor Toughness +2 Max Durability 410
 * **EPIC** **Tactical Boots** - Armor +3 Armor Toughness +2 Max Durability 429
 
-# **Other**
+# **OTHER**
 
 * **UNIQUE** **Night Vision Goggles** - Armor +1 Max Durability 240 
 
-# **Shield**
+# **SHIELDS**
 
 **UNIQUE**
 * **Riot Shield**  Block Power (Base stat) 75% Block Rating (Base stat) 50% Max Durability 512
 * **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 165 (Crafting Recipe: 4x Planks and 2x Sticks)
 * **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 275 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
 
-# **Weapons**
+# **WEAPONS**
 
 There are 3 types of weapons in Ablockalypse. Blunt, Sharp and Ranged. These are the base stats for each weapon.
 
-# **Blunt Weapons**
+# **BLUNT WEAPONS**
 
 **COMMON**
 * **Plank** - Attack Damage 3.0 Attack Speed 0.8 Max Durability 35 (Crafting Recipe: 16x Sticks)
@@ -79,7 +79,7 @@ There are 3 types of weapons in Ablockalypse. Blunt, Sharp and Ranged. These are
 **UNIQUE**
 * **Oar Pin** - Attack Damage 5.0 Attack Speed 1.6 Max Durability 180 (Crafting Recipe: Oar, Rolling Pin and 2x Duct Tape)
 
-# **Sharp Weapons**
+# **SHARP WEAPONS**
 
 **UNCOMMON**
 * **Pitchfork** - Attack Damage 4.0 Attack Speed 1.2 Max Durability 185
@@ -101,7 +101,7 @@ There are 3 types of weapons in Ablockalypse. Blunt, Sharp and Ranged. These are
 * **Machete Bat** - Attack Damage 7.0 Attack Speed 1.7 Max Durability 312 (Crafting Recipe: Machete, Cricket Bat and 2x Duct Tape)
 * **Plate Spear** - Attack Damage 4.0 Attack Speed 1.5 Max Durability 180 (Crafting Recipe: 2x Broken Plates, Cane and Duct Tape)
 
-# **Ranged**
+# **RANGED**
 
 **VERY RARE**
 * **Compound Bow** - Attack Damage 5.0 Projectile Damage 30.0 Max Durability 312
