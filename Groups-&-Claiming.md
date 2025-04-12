@@ -20,6 +20,7 @@ If a member leaves the group they will take their individual claimblock amount w
 
 - /ghelp - To see all group commands
 - /group create <group_name> - Creates a Group with the name given
+- /group chat <message> - Sends a message to your Group members
 - /group invite <player_name> - Sends an invite to the named player
 - /group uninvite <player_name> - Uninvite the named player
 - /group - To open your Group menu
