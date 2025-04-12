@@ -1,46 +1,44 @@
 # **Armor**
 
-**American Footballer Set**
-* **RARE** **Football Helmet** - Armor +1 Armor Toughness +2 Max Durability 55
-* **RARE** **Football Shoulder Pads** - Armor +5 Max Durability 112
-* **UNCOMMON** **Football Pants** - Armor +2 Max Durability 80
-* **COMMON** **Running Shoes** - Armor +1 Max Durability 65
+**Helmets**
 
-**Builder Set**
-* **UNCOMMON** **Construction Hat** - Armor +2 Max Durability 77
-* **COMMON** **Hi-Vis Vest** - Armor +3 Max Durability 80
-* **RARE** **Thick Jeans** - Armor +4 Max Durability 225
-* **VERY RARE** **Steel Toe Boots** - Armor +2 Max Durability 195
-
-**Biker Set**
-* **RARE** **Motorcycle Helmet** - Armor +2 Max Durability 165
-* **RARE** **Leather Vest** - Armor +4 Max Durability 240
-* **VERY RARE** **Leather Pants** - Armor +5 Max Durability 225
-* **UNCOMMON** **Leather Boots** - Armor +2 Max Durability 150
-
-**Riot Set**
-* **EPIC** **Riot Helmet** - Armor +3 Armor Roughness +2 Max Durability 350
-* **VERY RARE** **Bullet Proof Vest** - Armor +6 Armor Toughness +2 Max Durability 240
-* **EPIC** **Police Pants** - Armor +6 Armor Toughness +2 Max Durability 475
-* **EPIC** **Patrol Boots** - Armor +3 Armor Toughness +2 Max Durability 410
-
-**Tactical Set**
-* **EPIC** **Tactical Helmet** - Armor +2 Armor Toughness +2 Max Durability 275
-* **EPIC** **Tactical Vest** - Armor +8 Armor Toughness +2 Max Durability 528
-* **EPIC** **Tactical Pants** - Armor +6 Armor Toughness +2 Max Durability 495
-* **EPIC** **Tactical Boots** - Armor +3 Armor Toughness +2 Max Durability 429
-
-**Random Set**
 * **COMMON** **Bicycle Helmet** - Armor +1 Max Durability 55
-* **COMMON** **Life Jacket** - Armor +3 Max Durability 80
-* **UNCOMMON** **Knee Pads** - Armor +3 Max Durability 105
-* **RARE** **Firefighter Boots** - Armor +1 Max Durability 195
-
-**Other Set**
+* **UNCOMMON** **Construction Hat** - Armor +2 Max Durability 77
+* **RARE** **Football Helmet** - Armor +1 Armor Toughness +2 Max Durability 55
 * **RARE** **Hockey Helmet** - Armor +2 Max Durability 165
+* **RARE** **Motorcycle Helmet** - Armor +2 Max Durability 165
+* **EPIC** **Tactical Helmet** - Armor +2 Armor Toughness +2 Max Durability 275
+* **EPIC** **Riot Helmet** - Armor +3 Armor Roughness +2 Max Durability 350
+
+**Chestplates**
+
+* **COMMON** **Life Jacket** - Armor +3 Max Durability 80
+* **COMMON** **Hi-Vis Vest** - Armor +3 Max Durability 80
+* **RARE** **Leather Vest** - Armor +4 Max Durability 240
+* **RARE** **Football Shoulder Pads** - Armor +5 Max Durability 112
 * **RARE** **Baseball Chest Protector** - Armor +5 Max Durability 240
+* **VERY RARE** **Bullet Proof Vest** - Armor +6 Armor Toughness +2 Max Durability 240
+* **EPIC** **Tactical Vest** - Armor +8 Armor Toughness +2 Max Durability 528
+
+**Leggings**
+
 * **COMMON** **Hockey Shorts** - Armor +2 Max Durability 75
+* **UNCOMMON** **Football Pants** - Armor +2 Max Durability 80
+* **UNCOMMON** **Knee Pads** - Armor +3 Max Durability 105
+* **RARE** **Thick Jeans** - Armor +4 Max Durability 225
+* **VERY RARE** **Leather Pants** - Armor +5 Max Durability 225
+* **EPIC** **Police Pants** - Armor +6 Armor Toughness +2 Max Durability 475
+* **EPIC** **Tactical Pants** - Armor +6 Armor Toughness +2 Max Durability 495
+
+**Boots**
+
+* **COMMON** **Running Shoes** - Armor +1 Max Durability 65
 * **COMMON** **Rain Boots** - Armor +1 Max Durability 80
+* **UNCOMMON** **Leather Boots** - Armor +2 Max Durability 150
+* **RARE** **Firefighter Boots** - Armor +1 Max Durability 195
+* **VERY RARE** **Steel Toe Boots** - Armor +2 Max Durability 195
+* **EPIC** **Patrol Boots** - Armor +3 Armor Toughness +2 Max Durability 410
+* **EPIC** **Tactical Boots** - Armor +3 Armor Toughness +2 Max Durability 429
 
 # **Other**
 
@@ -50,8 +48,8 @@
 
 **UNIQUE**
 * **Riot Shield**  Block Power (Base stat) 75% Block Rating (Base stat) 50% Max Durability 512
-* **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 336 (Crafting Recipe: 4x Planks and 2x Sticks)
-* **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 425 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
+* **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 165 (Crafting Recipe: 4x Planks and 2x Sticks)
+* **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 275 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
 
 # **Weapons**
 
