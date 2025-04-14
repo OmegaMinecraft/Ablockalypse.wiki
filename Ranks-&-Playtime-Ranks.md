@@ -35,14 +35,14 @@
 
 # Playtime Ranks
 
-**Tracker**
+**Tracker 7 Days of Playtime**
 * Blue Tracker Prefix
 * Make Coloured Signs
 * One Time Rewards:
 * 25 Claimblocks
 * 20 Seeds and a Blue Backpack (claim with /kit Tracker) 
 
-**Forager**
+**Forager 14 Days of Playtime**
 * Green Forager Prefix
 * Make Coloured Signs
 * 7 minute cooldown on /RTP
@@ -50,7 +50,7 @@
 * 40 Claimblocks
 * 40 Seeds and a Green Backpack (claim with /kit Forager) 
 
-**Salvager**
+**Salvager 28 Days of Playtime**
 * Pale Yellow Salvager Prefix
 * Make Coloured Signs
 * 4 minute cooldown on /RTP
