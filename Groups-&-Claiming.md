@@ -48,3 +48,7 @@ This is separate to your Group set up, so you can set up a party with Group memb
 - /party teleport - &3Sends members a tp to you request. Must accept then stay still for 10 seconds, 10 minute cooldown after use
 - /party delete <party_name> - Deletes the party
 When the Creator (Leader) of the chat leaves the server a new one will be picked to stop the party being disbanded.
+- /party rank <player_name> <new rank> - Options are Member and Mod
+- /party kick <player_name> - Removes player from party
+- /party delete <party_name> - Deletes the party
+- /party info - Lists info about the party
