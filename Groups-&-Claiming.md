@@ -37,3 +37,14 @@ There are different permissions for those in a group:
 - **Owner** can break/place blocks, invite/kick/promote/demote member, change member permissions, access containers and claim/delete claims
 - **Co-owner** can break/place blocks, access containers, invite members and claim
 - **Member** can break/place blocks and access containers
+
+# Group Chat
+This is separate to your Group set up, so you can set up a party with Group members or other players outside your group.
+- /party create <party_name>
+- /party invite <player_name>
+- /party leave - to leave party 
+- /p <message> - Sends message in the party chat
+- /party chat [on/off] &3- toggle between public and party chat
+- /party teleport - &3Sends members a tp to you request. Must accept then stay still for 10 seconds, 10 minute cooldown after use
+- /party delete <party_name> - Deletes the party
+When the Creator (Leader) of the chat leaves the server a new one will be picked to stop the party being disbanded.
