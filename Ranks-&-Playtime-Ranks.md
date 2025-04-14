@@ -11,7 +11,7 @@
 
 **Hunter $25**
 * Orange Hunter Prefix
-* 6 minute cooldown on /RTP
+* 5 minute cooldown on /RTP
 * Make Coloured Signs
 * /ptime command to set the time of day for yourself
 * Priority slot
@@ -22,7 +22,7 @@
 
 **Survivor $50**
 * Yellow Survivor Prefix
-* 4 minute cooldown on /RTP
+* 3 minute cooldown on /RTP
 * Make Coloured Signs
 * Ability to colour IGN ingame
 * /ptime command to set the time of day for yourself
@@ -53,7 +53,7 @@
 **Salvager**
 * Pale Yellow Salvager Prefix
 * Make Coloured Signs
-* 5 minute cooldown on /RTP
+* 4 minute cooldown on /RTP
 * Ability to colour IGN ingame
 * One Time Rewards:
 * 60 Claimblocks
