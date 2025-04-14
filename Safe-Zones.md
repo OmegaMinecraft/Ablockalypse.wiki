@@ -3,7 +3,7 @@ They contain a Trader and are Zombie free NO PVP zones.
 You have access to /craft and /warp while in a SafeZone.
 To warp you must first find a Safe Zone in each district to unlock the Safe Zone warps in that District. Once a district is unlocked you can Warp from another Safe Zone and it will randomly teleport you to one of the Safe Zones in the selected District.
 
-All Safe Zones have a large red and white Radio Tower above them, and fences around the entrance. Simply walk onto the Yellow Square to automatically be teleported inside. To leave simple walk on the Red square which will teleport you back outside.
+All Safe Zones have a large red and white Radio Tower above them, and fences around the entrance. Simply click the iron doors to automatically be teleported inside/ outside.
 
 ![](https://drive.google.com/uc?export=view&id=1leSEQANGPtnvBdiOwswnMwgwh23LSJJ1)
 
