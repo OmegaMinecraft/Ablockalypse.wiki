@@ -13,8 +13,7 @@ You **MUST** be in a group to claim, even if you plan to be a lone wolf.
 # Groups
 
 You can now team up with others by creating a group and inviting others to join you.
-Those in a group will share their claimblocks and can build together to survive the Ablockalypse! You will also have access to your own Group Chat and No PVP between Group members (very easy to accidentally hit each other when fighting a horde!)
-The Owner will also be able to tp all members in-game to where they are.
+Those in a group will share their claimblocks and can build together to survive the Ablockalypse! 
 
 If a member leaves the group they will take their individual claimblock amount with them. Any claims that were made will remain for those still in the group but you may go into a negative amount of claimblocks which will prevent you from making any new claims, once you have earned those additional claimblocks and more you will be able to claim more areas again.
 
@@ -39,7 +38,8 @@ There are different permissions for those in a group:
 - **Member** can break/place blocks and access containers
 
 # Group Chat
-This is separate to your Group set up, so you can set up a party with Group members or other players outside your group.
+This is separate to your Group set up, so you can set up a party with Group members or other players outside your group. This will also enable No PVP between party members (very easy to accidentally hit each other when fighting a horde!)
+The Owner will also be able to tp all members in-game to where they are.
 - /party create <party_name>
 - /party invite <player_name>
 - /party leave - to leave party 
