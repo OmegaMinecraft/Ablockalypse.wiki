@@ -49,7 +49,7 @@ For those wanting extra healing and Health recipes.
 - Level 5 - 1 Health point extra from health items when Healing others
 The animation will still look the same when healing others, you just won't receive the health points.
 
-# **Freerunner**
+# **Freerunner** CURRENTLY DISABLED
 Receive less damage from falling
 - Level 1 - 0.5 Health point less damage
 - Level 2 - 1 Health Point less damage
@@ -81,7 +81,7 @@ Decrease detection distance and Increase Sneak/ Crouch Speed
 - Level 4 - 30% Quicker when Sneaking
 - Level 5 - Decreases Zombie detection from 3 to 2 blocks when Sneaking
 
-# **Veterinarian**
+# **Veterinarian** CURRENTLY DISABLED
 All things Wolf
 - Level 1 - Ability to name your tamed Wolf (using /name - while looking at the tamed wolf)
 - Level 2 - 2/3 Chance of taming (Increase from default 1/3)
