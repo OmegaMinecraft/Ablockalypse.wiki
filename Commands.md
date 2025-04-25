@@ -33,6 +33,18 @@ Here are some commands to help you survive the Ablockalypse.
 * /group transfer <player_name> - Transfer group to someone else 
 * /claim - Allows you to claim an area
 * /seeclaims - Shows an outline of your claim for a limited amount of time
+- /party create <party_name>
+- /party invite <player_name>
+- /party leave - to leave party 
+- /p <message> - Sends message in the party chat
+- /party chat [on/off] &3- toggle between public and party chat
+- /party teleport - &3Sends members a tp to you request. Must accept then stay still for 10 seconds, 10 minute cooldown after use
+- /party delete <party_name> - Deletes the party
+When the Creator (Leader) of the chat leaves the server a new one will be picked to stop the party being disbanded.
+- /party rank <player_name> <new rank> - Options are Member and Mod
+- /party kick <player_name> - Removes player from party
+- /party delete <party_name> - Deletes the party
+- /party info - Lists info about the party
 
 
 # Rank Commands
