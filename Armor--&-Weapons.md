@@ -93,7 +93,7 @@ There are 3 types of weapons in Ablockalypse. Blunt, Sharp and Ranged. These are
 * **Hunting Knife** - Attack Damage 6.0 Attack Speed 2.0 Max Durability 312
 
 **EPIC**
-* **Katana** - Attack Damage 7.0 Attack Speed 1.6 Max Durability 312
+* **Katana** - Attack Damage 7.0 Attack Speed 1.8 Max Durability 312
 * **Scythe** - Attack Damage 7.0 Attack Speed 1.6 Max Durability 502
 
 **UNIQUE**
