@@ -47,9 +47,9 @@
 # **SHIELDS**
 
 **UNIQUE**
-* **Riot Shield**  Block Power (Base stat) 75% Block Rating (Base stat) 50% Max Durability 512
-* **Plank Shield** Block Power (Base stat) 50% Block Rating (Base stat) 40% Max Durability 165 (Crafting Recipe: 4x Planks and 2x Sticks)
-* **Sheet Metal Shield** Block Power (Base stat) 70% Block Rating (Base stat) 45% Max Durability 275 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
+* **Riot Shield** (Base stat) 50% Max Durability 512
+* **Plank Shield** Block Power (Base stat) Max Durability 165 (Crafting Recipe: 4x Planks and 2x Sticks)
+* **Sheet Metal Shield** (Base stat) Max Durability 275 (Crafting Recipe: 3x Sheet Metal and 2x Scrap Metal)
 
 # **WEAPONS**
 
