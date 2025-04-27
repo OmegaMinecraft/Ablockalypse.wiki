@@ -18,7 +18,7 @@ Here are some commands to help you survive the Ablockalypse.
 * /quests - See which Quests you currently have active
 * /sethome - Players have access to 1. Sets a Home location you can teleport to (best placed in your claim) There is an hour cooldown after setting it before you can set it again if you wanted to move it
 * /removehome - Deletes the sethome
-* /home - Teleports you to your sethome location
+* /home home- Teleports you to your sethome location
 * /group - Brings up your Group Menu
 * /ghelp - Brings up a list of all Group commands
 * /group create <group_name>
