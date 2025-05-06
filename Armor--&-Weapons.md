@@ -7,7 +7,7 @@
 * **RARE** **Football Helmet** - Armor +1 Armor Toughness +2 Max Durability 55
 * **RARE** **Hockey Helmet** - Armor +2 Max Durability 165
 * **RARE** **Motorcycle Helmet** - Armor +2 Max Durability 165
-* **EPIC** **Tactical Helmet** - Armor +2 Armor Toughness +2 Max Durability 275
+* **EPIC** **Tactical Helmet** - Armor +3 Armor Toughness +2 Max Durability 363
 * **EPIC** **Riot Helmet** - Armor +3 Armor Roughness +2 Max Durability 350
 
 **CHESTPLATES**
