@@ -35,8 +35,6 @@
 - **Cereal Ball** - Restores 4 Hunger Points, Saturation 3.0  
 - **PB&J Sandwich** - Restores 4 Hunger Points, Saturation 3.0  
 
-![Food Items](https://drive.google.com/uc?export=view&id=1Hp7dribUW1ZeK93IkVybiFLtW49JmC5J)
-
 ---
 
 # Drink Items
@@ -63,8 +61,6 @@
 ## UNIQUE
 - **Herbal Tea** - Restores 2 Thirst Points, 1 Health Point (*Crafting: Herbal Teabag, Broken Bottle, 2x Dirty Water*)  
 - **Weak Coffee** - Restores 1.5 Thirst Points, Increase Damage 10s (*Crafting: 3x Coffee Beans, Broken Bottle, 2x Dirty Water*)  
-
-![Drink Items](https://drive.google.com/uc?export=view&id=1YZ_VpBkwOMV0jZy7CsFf72T5AphnYusp)
 
 ---
 
@@ -93,8 +89,6 @@
 - **Tourniquet** - Heals 3 Health Points (*Crafting: Fabric, Cloth*)  
 - **Bandaid** - Heals 2 Health Points (*Crafting: Duct Tape, 2x Cloth*)  
 - **Small Medkit** - Heals 4 Health Points (*Crafting: 2x Vitamins, 2x Cloth*)  
-
-![Health Items](https://drive.google.com/uc?export=view&id=1jEvUU9m7rGn4oNLo7gh4tRtV28NalHC8)
 
 ---
 
