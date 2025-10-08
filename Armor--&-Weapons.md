@@ -44,7 +44,7 @@
 
 - **UNIQUE** Night Vision Goggles - Armor +1, Max Durability 240  
 
-# Shields
+# SHIELDS
 
 ## Unique
 
