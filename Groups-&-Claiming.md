@@ -1,54 +1,67 @@
-# Claiming
+# Claiming & Groups
 
-You can now claim an area, where you can build and store your items! You can also place a bed and set your respawn! (pretty handy if the Zombies get you!)
-You **MUST** be in a group to claim, even if you plan to be a lone wolf.
+## Claiming
 
-**Certain areas and shops are protected and cannot be claimed. Please do not claim to intentionally block an area.**
+You can now **claim an area** where you can build and store your items! You can also place a **bed** to set your respawn point — very handy if Zombies get you!  
 
-- /claim - then Right-click two opposite corners of the floor to form a square or rectangle. There is an example in the lobby.
-- Claims are 5 blocks high (including the floor you clicked)
-- /seeclaims - Shows the outline of the claim for a limited amount of time
-- You can delete claims in the /group menu
+> **Note:** You **must** be in a group to claim, even if you plan to play solo. Certain areas and shops are protected and cannot be claimed. Please do not claim areas to intentionally block others.
 
-# Groups
+### Claim Commands
 
-You can now team up with others by creating a group and inviting others to join you.
-Those in a group will share their claimblocks and can build together to survive the Ablockalypse! 
+- `/claim` - Right-click two opposite corners of the floor to form a square or rectangle. (An example is available in the lobby.)  
+  - Claims are **5 blocks high** (including the floor you clicked).  
+- `/seeclaims` - Shows the outline of your claim for a limited time.  
+- Claims can be deleted in the **/group** menu.  
 
-If a member leaves the group they will take their individual claimblock amount with them. Any claims that were made will remain for those still in the group but you may go into a negative amount of claimblocks which will prevent you from making any new claims, once you have earned those additional claimblocks and more you will be able to claim more areas again.
+---
 
-- /ghelp - To see all group commands
-- /group create <group_name> - Creates a Group with the name given
-- /group chat <message> - Sends a message to your Group members
-- /group invite <player_name> - Sends an invite to the named player
-- /group uninvite <player_name> - Uninvite the named player
-- /group - To open your Group menu
-- /group invites - Checks for any invites
-- /group accept <group_name> - Accepts the invite from that group
-- /group list - Lists members of the group
-- /group leave - Leaves the group
-- /group kick <player_name> - Kicks named player from the group
-- /group promote <player_name> - Promotes named player
-- /group demote <player_name> - Demotes named player
-- /group transfer <player_name> - Transfers the group to named player
+## Groups
 
-There are different permissions for those in a group:
-- **Owner** can break/place blocks, invite/kick/promote/demote member, change member permissions, access containers and claim/delete claims
-- **Co-owner** can break/place blocks, access containers, invite members and claim
-- **Member** can break/place blocks and access containers
+You can team up with others by creating a **group**. Members share their **claim blocks** and can build together to survive the Ablockalypse!  
 
-# Group Chat
-This is separate to your Group set up, so you can set up a party with Group members or other players outside your group. This will also enable No PVP between party members (very easy to accidentally hit each other when fighting a horde!)
-The Owner will also be able to tp all members in-game to where they are.
-- /party create <party_name>
-- /party invite <player_name>
-- /party leave - to leave party 
-- /p <message> - Sends message in the party chat
-- /party chat [on/off] &3- toggle between public and party chat
-- /party teleport - &3Sends members a tp to you request. Must accept then stay still for 10 seconds, 10 minute cooldown after use
-- /party delete <party_name> - Deletes the party
-When the Creator (Leader) of the chat leaves the server a new one will be picked to stop the party being disbanded.
-- /party rank <player_name> <new rank> - Options are Member and Mod
-- /party kick <player_name> - Removes player from party
-- /party delete <party_name> - Deletes the party
-- /party info - Lists info about the party
+- If a member leaves the group, they keep their **individual claim blocks**.  
+- Any claims made remain for remaining members.  
+- If leaving puts you into negative claim blocks, you cannot claim new areas until you earn more.  
+
+### Group Commands
+
+- `/ghelp` - See all group commands.  
+- `/group create <group_name>` - Creates a group with the given name.  
+- `/group chat` - Sends a message to your group members.  
+- `/group invite <player_name>` - Invites a player to your group.  
+- `/group uninvite <player_name>` - Removes an invite.  
+- `/group` - Opens your group menu.  
+- `/group invites` - Checks for any pending invites.  
+- `/group accept <group_name>` - Accepts an invite.  
+- `/group list` - Lists members of the group.  
+- `/group leave` - Leaves your current group.  
+- `/group kick <player_name>` - Kicks a member from the group.  
+- `/group promote <player_name>` - Promotes a member.  
+- `/group demote <player_name>` - Demotes a member.  
+- `/group transfer <player_name>` - Transfers ownership of the group to another member.  
+
+### Group Permissions
+
+- **Owner**: Break/place blocks, invite/kick/promote/demote members, change permissions, access containers, claim/delete claims.  
+- **Co-owner**: Break/place blocks, access containers, invite members, claim.  
+- **Member**: Break/place blocks, access containers.  
+
+---
+
+## Group Chat & Parties
+
+Group chat is separate from groups, you can set up a **party** with group members or other players. Party members **cannot PVP** each other, and the party owner can **teleport members** to their location.
+
+### Party Commands
+
+- `/party create <party_name>` - Create a party.  
+- `/party invite <player_name>` - Invite a player to your party.  
+- `/party leave` - Leave a party.  
+- `/p` - Sends a message in party chat.  
+- `/party chat [on/off]` - Toggle between public and party chat.  
+- `/party teleport` - Sends a teleport request to party members (must accept and stay still for 10 seconds, 10-minute cooldown).  
+- `/party delete <party_name>` - Delete a party. A new leader is automatically assigned if the original creator leaves.  
+- `/party rank <player_name>` - Assigns ranks (Member or Mod).  
+- `/party kick <player_name>` - Removes a player from the party.  
+- `/party info` - Shows party information.  
+
