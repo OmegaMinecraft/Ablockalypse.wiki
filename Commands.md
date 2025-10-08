@@ -1,60 +1,67 @@
 Here are some commands to help you survive the Ablockalypse.
 
-# General Commands
-* /wiki - To bring up this Wiki
-* /menu - Opens the Menu that contains more information about the Server
-* /rules - Shows the rules for our server
-* /ignore [playername] - Stops showing you the messages from that player  
-* /msg [playername] - Sends a private message to the player
-* /r - Replies to the last /msg received
-* /map - Brings up the link to our interactive Map
-* /graceperiod cancel - After death you will have a 2 minute grace period (NO PVP) this command will cancel it
-* /rtp - Randomly teleport around the map. You must stay still for 10 seconds before it will teleport you. There is a 5 minute cooldown after use
-* /sit - For those times where you just want to sit back and enjoy the carnage
-* /craft - To craft items
-* /skills - Opens the Skills menu
-* /auctionhouse or /ah - Opens the Auction House
-* /ah sell <price> - Hold the item you wish to sell in the Auction and run this command (i.e /ah sell 20)
-* /quests - See which Quests you currently have active
-* /sethome - Players have access to 1. Sets a Home location you can teleport to (best placed in your claim) There is an hour cooldown after setting it before you can set it again if you wanted to move it
-* /removehome - Deletes the sethome
-* /home home- Teleports you to your sethome location
-* /group - Brings up your Group Menu
-* /ghelp - Brings up a list of all Group commands
-* /group create <group_name>
-* /group chat <message> - Sends the massage only to your Group Members
-* /group invite <player_name> 
-* /group uninvite <player_name>
-* /group - Opens your Group menu
-* /group invites - Check your invites 
-* /group accept <group_name> - To accept an invite 
-* /group list - To list members of your group 
-* /group leave - To leave the group 
-* /group kick <player_name> - Kick a member from your group 
-* /group promote <player_name> - To promote player
-* /group demote <player_name> - Demotes player
-* /group transfer <player_name> - Transfer group to someone else 
-* /claim - Allows you to claim an area
-* /seeclaims - Shows an outline of your claim for a limited amount of time
-- /party create <party_name>
-- /party invite <player_name>
-- /party leave - to leave party 
-- /p <message> - Sends message in the party chat
-- /party chat [on/off] &3- toggle between public and party chat
-- /party teleport - &3Sends members a tp to you request. Must accept then stay still for 10 seconds, 10 minute cooldown after use
-- /party delete <party_name> - Deletes the party
-When the Creator (Leader) of the chat leaves the server a new one will be picked to stop the party being disbanded.
-- /party rank <player_name> <new rank> - Options are Member and Mod
-- /party kick <player_name> - Removes player from party
-- /party delete <party_name> - Deletes the party
-- /party info - Lists info about the party
+# Commands
 
+## General Commands
 
-# Rank Commands
-* /Colors - Shows whats colors and color codes can be used in chat
-* /sethome [name] - Can set home every hour (replaces previous set home)
-* /home [name] - Teleports you to where you last set home
-* /delhome [name] - Deletes last set home
-* /pweather (weather) - Set your own weather (only effects you)
-* /ptime (time) - Set the time of day (run command again to change) (only effects you)
+- `/wiki` - Opens this Wiki.  
+- `/menu` - Opens the server Menu with more information.  
+- `/rules` - Shows the server rules.  
+- `/ignore [playername]` - Stops messages from a specific player.  
+- `/msg [playername]` - Sends a private message to a player.  
+- `/r` - Replies to the last private message received.  
+- `/map` - Brings up the link to the interactive map.  
+- `/graceperiod cancel` - Cancels the 2-minute grace period (NO PVP) after death.  
+- `/rtp` - Randomly teleport around the map. Must stay still for 10 seconds. 5-minute cooldown.  
+- `/sit` - Sit down and relax.  
+- `/craft` - Opens the crafting menu.  
+- `/skills` - Opens the Skills menu.  
+- `/auctionhouse` or `/ah` - Opens the Auction House.  
+- `/ah sell` - Hold the item you want to sell and run this command (e.g. `/ah sell 20`).  
+- `/quests` - Shows active quests.  
+- `/sethome` - Set your Home location (1 per player). 1-hour cooldown before moving.  
+- `/removehome` - Deletes your set home.  
+- `/home` - Teleports you to your set home location.  
+- `/group` - Opens your Group menu.  
+- `/ghelp` - Shows all Group commands.  
+- `/group create <group_name>` - Creates a group.  
+- `/group chat` - Sends a message only to your Group members.  
+- `/group invite <player_name>` - Invites a player to your group.  
+- `/group uninvite <player_name>` - Removes an invite.  
+- `/group invites` - Checks pending invites.  
+- `/group accept <group_name>` - Accepts a group invite.  
+- `/group list` - Lists members of your group.  
+- `/group leave` - Leaves the group.  
+- `/group kick <player_name>` - Kicks a member from the group.  
+- `/group promote <player_name>` - Promotes a member.  
+- `/group demote <player_name>` - Demotes a member.  
+- `/group transfer <player_name>` - Transfers group ownership.  
+- `/claim` - Claim an area.  
+- `/seeclaims` - Shows the outline of your claim for a limited time.  
+
+### Party Commands
+
+- `/party create <party_name>` - Creates a party.  
+- `/party invite <player_name>` - Invites a player to your party.  
+- `/party leave` - Leaves the party.  
+- `/p` - Sends a message in party chat.  
+- `/party chat [on/off]` - Toggle between public and party chat.  
+- `/party teleport` - Sends a teleport request to party members. Must accept and stay still for 10 seconds. 10-minute cooldown.  
+- `/party delete <party_name>` - Deletes the party. A new leader is assigned if the creator leaves.  
+- `/party rank <player_name>` - Assigns a rank (Member or Mod).  
+- `/party kick <player_name>` - Removes a player from the party.  
+- `/party info` - Shows party information.  
+
+---
+
+## Rank Commands
+
+- `/Colors` - Shows available colors and chat color codes.  
+- `/sethome [name]` - Set a home every hour (replaces previous home).  
+- `/home [name]` - Teleport to your set home.  
+- `/delhome [name]` - Deletes your set home.  
+- `/pweather [weather]` - Sets your own personal weather.  
+- `/ptime [time]` - Sets the time of day (personal only).  
+- `/itemname [item]` - Rename the item you are holding (color codes allowed, e.g. `/itemname &4&lAwesome Sword`).  
+
 
