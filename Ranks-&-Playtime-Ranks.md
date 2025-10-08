@@ -26,6 +26,7 @@
 - **Cooldown on /RTP:** 3 minutes  
 - Can make **coloured signs**  
 - Ability to **colour your in-game name (IGN)**  
+- Two Homes you can set
 - `/ptime` command to set the time of day for yourself  
 - `/pweather` command to set the weather for yourself  
 - `/sethome` (1-hour cooldown) 
