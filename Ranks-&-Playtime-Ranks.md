@@ -12,7 +12,7 @@
 
 ## Hunter $25
 - **Prefix:** Orange Hunter  
-- **Cooldown on /RTP:** 5 minutes  
+- **Cooldown on /RTP:** 6 minutes  
 - Can make **coloured signs**  
 - `/ptime` command to set the time of day for yourself  
 - **Priority slot**  
@@ -23,7 +23,7 @@
 
 ## Survivor $50
 - **Prefix:** Yellow Survivor  
-- **Cooldown on /RTP:** 3 minutes  
+- **Cooldown on /RTP:** 4 minutes  
 - Can make **coloured signs**  
 - Ability to **colour your in-game name (IGN)**  
 - Two Homes you can set
@@ -61,7 +61,7 @@
 ## Salvager – 28 Days of Playtime
 - **Prefix:** Pale Yellow Salvager  
 - Can make **coloured signs**  
-- **Cooldown on /RTP:** 4 minutes  
+- **Cooldown on /RTP:** 5 minutes  
 - Ability to **colour your in-game name (IGN)**  
 - **One-Time Rewards:**  
   - 60 Claimblocks  
