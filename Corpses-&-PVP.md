@@ -1,5 +1,3 @@
-# PVP & Corpses
-
 The world can be a very dangerous and unforgiving place, not only are there **Zombies** and **Angry Dogs** to watch out for, but other **survivors** as well.
 
 Sometimes, survival means taking from others. To do that, you must *“remove”* them and **loot their corpse**.
