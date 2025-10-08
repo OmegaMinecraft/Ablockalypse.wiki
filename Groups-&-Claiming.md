@@ -2,7 +2,7 @@
 
 ## Claiming
 
-You can now **claim an area** where you can build and store your items! You can also place a **bed** to set your respawn point — very handy if Zombies get you!  
+You can now **claim an area** where you can build and store your items! You can also place a **bed** to set your respawn point, very handy if Zombies get you!  
 
 > **Note:** You **must** be in a group to claim, even if you plan to play solo. Certain areas and shops are protected and cannot be claimed. Please do not claim areas to intentionally block others.
 
