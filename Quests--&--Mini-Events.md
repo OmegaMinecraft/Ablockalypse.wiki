@@ -1,18 +1,21 @@
-# **Quest Scrolls**
+# Quest Scrolls
 
-Quest scrolls can be found in containers throughout the world.
-To accept a Quest simply right click while holding it, this will move it to your **/Quests** menu where it will keep track of your progress.
+Quest scrolls can be found in containers throughout the world.  
 
-The default amount of Quests you can have active at one time is 3 (They cannot be the same Quest).
+- **Accepting a Quest:** Right-click while holding a quest scroll to add it to your `/quests` menu. This menu will track your progress.  
+- **Active Quests:** You can have up to **3 active quests** at one time (cannot be duplicates).  
+- **Completing a Quest:** Once completed, the quest is automatically removed from your menu.  
+- **Canceling a Quest:** Open `/quests` and right-click the quest you wish to cancel.  
 
-Once you have completed a Quest it will automatically be removed.
+> **Rewards:** Most quests reward **XP**, and some also provide **Tags** or **Seeds**.  
+> Some quests have **multiple steps**. The current step is always listed in your `/quests` menu.  
 
-You can also cancel a Quest by opening your menu with /Quests and right clicking the one you wish to cancel. 
+---
 
-Most Quests will reward XP. Some will give additional rewards like Tags or Seeds.
-Some Quests have multiple steps in order to complete. The current step will always be listed in /Quests
+# Mini Events
 
-# **Mini Events**
+Every few hours, a **Mini Event** will appear.  
 
-Every couple of hours a Mini Event will pop up, they last between 5-10 minutes. The winner will receive a Prize Crate key which can be claimed at /warp crates which can be accessed from the Safe Zones.
-You may need to kill Zombies, some Birds, maybe cause the most damage. The Event will let you know!
+- **Duration:** 5–10 minutes  
+- **Prize:** The winner receives a **Prize Crate Key**, claimable at `/warp crates` in Safe Zones.  
+- **Objectives:** You may be asked to kill Zombies, hunt birds, or deal the most damage. The event will provide instructions on what to do!  
