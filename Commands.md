@@ -1,7 +1,5 @@
 Here are some commands to help you survive the Ablockalypse.
 
-# Commands
-
 ## General Commands
 
 - `/wiki` - Opens this Wiki.  
