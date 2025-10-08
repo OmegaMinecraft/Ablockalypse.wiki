@@ -46,7 +46,7 @@
 
 ## Shields
 
-### UNIQUE
+### Unique
 
 - Riot Shield - Base stat 50%, Max Durability 512  
 - Plank Shield - Block Power (Base stat), Max Durability 165 *(Crafting Recipe: 4x Planks, 2x Sticks)*  
@@ -60,7 +60,7 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 
 ## Blunt Weapons
 
-### COMMON
+### Common
 
 - Plank - Attack Damage 3.0, Attack Speed 0.8, Max Durability 35 *(Crafting: 16x Sticks)*  
 - Rolling Pin - Attack Damage 3.0, Attack Speed 0.8, Max Durability 65  
@@ -69,21 +69,21 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 - Oar - Attack Damage 3.0, Attack Speed 1.0, Max Durability 105  
 - Baseball Bat - Attack Damage 4.0, Attack Speed 1.2, Max Durability 165  
 
-### UNCOMMON
+### Uncommon
 
 - Crowbar - Attack Damage 4.0, Attack Speed 1.2, Max Durability 185 *(also used for breaking glass)*  
 - Claw Hammer - Attack Damage 4.0, Attack Speed 1.6, Max Durability 185  
 
-### RARE
+### Rare
 
 - Wrench - Attack Damage 4.0, Attack Speed 1.2, Max Durability 250  
 - Cricket Bat - Attack Damage 4.0, Attack Speed 1.4, Max Durability 250  
 
-### EPIC
+### Epic
 
 - SledgeHammer - Attack Damage 9.0, Attack Speed 0.6, Max Durability 502  
 
-### UNIQUE
+### Unique
 
 - Oar Pin - Attack Damage 5.0, Attack Speed 1.6, Max Durability 180 *(Crafting: Oar, Rolling Pin, 2x Duct Tape)*  
 
@@ -91,26 +91,26 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 
 ## Sharp Weapons
 
-### UNCOMMON
+### Uncommon
 
 - Pitchfork - Attack Damage 4.0, Attack Speed 1.2, Max Durability 185  
 
-### RARE
+### Rare
 
 - Meat Clever - Attack Damage 6.0, Attack Speed 1.6, Max Durability 250  
 
-### VERY RARE
+### Very Rare
 
 - Machete - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312  
 - Fire Axe - Attack Damage 7.0, Attack Speed 1.0, Max Durability 312  
 - Hunting Knife - Attack Damage 6.0, Attack Speed 2.0, Max Durability 312  
 
-### EPIC
+### Epic
 
 - Katana - Attack Damage 7.0, Attack Speed 1.8, Max Durability 312  
 - Scythe - Attack Damage 7.0, Attack Speed 1.6, Max Durability 502  
 
-### UNIQUE
+### Unique
 
 - Scrap Metal Spear - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312 *(Crafting: Plank, 4x Scrap Metal, Duct Tape)*  
 - Machete Bat - Attack Damage 7.0, Attack Speed 1.7, Max Durability 312 *(Crafting: Machete, Cricket Bat, 2x Duct Tape)*  
@@ -120,12 +120,12 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 
 ## Ranged Weapons
 
-### VERY RARE
+### Very Rare
 
 - Compound Bow - Attack Damage 5.0, Projectile Damage 30.0, Max Durability 312  
 - Molotov - Radius 5, Does fire damage for 5 seconds *(Crafting: Cooking Oil, Junkmail, Cloth)*  
 
-### EPIC
+### Epic
 
 - Recurve CrossBow - Attack Damage 5.0, Projectile Damage 50.0, Max Durability 312
 
