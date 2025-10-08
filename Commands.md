@@ -14,7 +14,6 @@ Here are some commands to help you survive the Ablockalypse.
 - `/sit` - Sit down and relax.  
 - `/craft` - Opens the crafting menu.  
 - `/skills` - Opens the Skills menu.  
-- `/auctionhouse` or `/ah` - Opens the Auction House.  
 - `/ah sell` - Hold the item you want to sell and run this command (e.g. `/ah sell 20`).  
 - `/quests` - Shows active quests.  
 - `/sethome` - Set your Home location (1 per player). 1-hour cooldown before moving.  
