@@ -44,9 +44,9 @@
 
 - **UNIQUE** Night Vision Goggles - Armor +1, Max Durability 240  
 
-## Shields
+# Shields
 
-### Unique
+## Unique
 
 - Riot Shield - Base stat 50%, Max Durability 512  
 - Plank Shield - Block Power (Base stat), Max Durability 165 *(Crafting Recipe: 4x Planks, 2x Sticks)*  
