@@ -67,13 +67,13 @@ Enhances healing and health item effects.
 
 ---
 
-## Freerunner (CURRENTLY DISABLED)
-Reduces fall damage.  
-- Level 1: 0.5 less damage  
-- Level 2: 1 less damage  
-- Level 3: 1.5 less damage  
-- Level 4: 2 less damage  
-- Level 5: 2.5 less damage  
+## Ninja
+Reduced fall damage, Improve stealth and sneaking speed.
+- Level 1: 1 less damage  
+- Level 2: +15% sneak speed   
+- Level 3: Zombie detection reduced from 5 → 4 blocks when sneaking 
+- Level 4: +30% sneak speed 
+- Level 5: Zombie detection reduced from 4 → 3 blocks when sneaking 
 
 ---
 
@@ -95,14 +95,6 @@ Increases default damage resistance.
 - Level 4: 2 less damage received  
 - Level 5: 2.5 less damage received  
 
----
-
-## Spy
-Improves stealth and sneaking speed.  
-- Level 1: Zombie detection reduced from 5 → 4 blocks when sneaking  
-- Level 2: +15% sneak speed  
-- Level 3: Zombie detection reduced from 4 → 3 blocks  
-- Level 4: +30% sneak speed  
-- Level 5: Zombie detection reduced from 3 → 2 blocks  
+--- 
 
 
