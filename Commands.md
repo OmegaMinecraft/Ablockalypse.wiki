@@ -16,9 +16,9 @@ Here are some commands to help you survive the Ablockalypse.
 - `/skills` - Opens the Skills menu.  
 - `/ah sell` - Hold the item you want to sell and run this command (e.g. `/ah sell 20`).  
 - `/quests` - Shows active quests.  
-- `/sethome` - Set your Home location (1 per player). 1-hour cooldown before moving.  
+- `/sethome [name]` - Set your Home location (1 per player). 1 hour cooldown before being able to set a new one.  
+- `/home [name]` - To teleport to your home, must include the name! 10 minute cooldown after use.
 - `/removehome` - Deletes your set home.  
-- `/home` - Teleports you to your set home location.
 
 ### Group Commands
   
