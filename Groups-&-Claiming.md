@@ -17,7 +17,7 @@ You can now **claim an area** where you can build and store your items! You can 
 
 ## Homes
 
-Everyone has access to making one Home Warp using `/sethome` you can then use `/home` to teleport to it. To delete your sethome do /removehome.
+Everyone has access to making one Home Warp using `/sethome` you can then use `/home` to teleport to it. To delete your sethome do `/removehome`.
 
 > **Note:** There is a ten minute cooldown after using `/home` and a 1 hour cooldown on the command `/sethome`
 
