@@ -22,22 +22,22 @@ Here are some commands to help you survive the Ablockalypse.
 
 ### Group Commands
   
-- `/group` - Opens your Group menu.  
-- `/ghelp` - Shows all Group commands.  
-- `/group create <group_name>` - Creates a group.  
-- `/group chat` - Sends a message only to your Group members.  
-- `/group invite <player_name>` - Invites a player to your group.  
-- `/group uninvite <player_name>` - Removes an invite.  
-- `/group invites` - Checks pending invites.  
-- `/group accept <group_name>` - Accepts a group invite.  
-- `/group list` - Lists members of your group.  
-- `/group leave` - Leaves the group.  
-- `/group kick <player_name>` - Kicks a member from the group.  
-- `/group promote <player_name>` - Promotes a member.  
-- `/group demote <player_name>` - Demotes a member.  
-- `/group transfer <player_name>` - Transfers group ownership.  
+- `/chelp` - See all group commands.  
+- `/clan create <group_name>` - Creates a clan with the given name.  
+- `/clan chat` - Sends a message to your clan members.  
+- `/clan invite <player_name>` - Invites a player to your clan.  
+- `/clan uninvite <player_name>` - Removes an invite.  
+- `/clan` - Opens your Clan menu.  
+- `/clan invites` - Checks for any pending invites.  
+- `/clan accept <clan_name>` - Accepts an invite.  
+- `/clan list` - Lists members of the clan.  
+- `/clan leave` - Leaves your current clan.  
+- `/clan kick <player_name>` - Kicks a member from the clan.  
+- `/clan promote <player_name>` - Promotes a member.  
+- `/clan demote <player_name>` - Demotes a member.  
+- `/clan transfer <player_name>` - Transfers ownership of the clan to another member. 
 - `/claim` - Claim an area.  
-- `/seeclaims` - Shows the outline of your claim for a limited time.  
+- `/claim info` - Shows the outline of your claim for a limited time.  
 
 ### Party Commands
 
