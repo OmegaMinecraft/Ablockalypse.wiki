@@ -34,9 +34,9 @@ Members share their **claim blocks** and can build together to survive the Abloc
 
 ### Clan Commands
 
-- `/chelp` - See all group commands.  
-- `/clan create <group_name>` - Creates a clan with the given name.  
-- `/clan chat` - Sends a message to your clan members.  
+- `/clan help` - See all Clan commands. 
+- `/clan create <name>` - Creates a clan with the given name. 
+- `/clan rename <name>` - Renames your clan (leader only).  
 - `/clan invite <player_name>` - Invites a player to your clan.  
 - `/clan uninvite <player_name>` - Removes an invite.  
 - `/clan` - Opens your Clan menu.  
