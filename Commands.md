@@ -10,7 +10,8 @@ Here are some commands to help you survive the Ablockalypse.
 - `/r` - Replies to the last private message received.  
 - `/map` - Brings up the link to the interactive map.  
 - `/graceperiod cancel` - Cancels the 2-minute grace period (NO PVP) after death.  
-- `/rtp` - Randomly teleport around the map. Must stay still for 10 seconds. 5-minute cooldown.  
+- `/rtp` - Randomly teleport around the map. Must stay still for 10 seconds. 5-minute cooldown.
+- `/trapped` - Will teleport you nearby if you get stuck anywhere. 
 - `/sit` - Sit down and relax.  
 - `/craft` - Opens the crafting menu.  
 - `/skills` - Opens the Skills menu.  
