@@ -21,7 +21,7 @@ Here are some commands to help you survive the Ablockalypse.
 - `/home [name]` - To teleport to your home, must include the name! 10 minute cooldown after use.
 - `/removehome` - Deletes your set home.  
 
-### Group Commands
+### Clan Commands
   
 - `/chelp` - See all group commands.  
 - `/clan create <group_name>` - Creates a clan with the given name.  
