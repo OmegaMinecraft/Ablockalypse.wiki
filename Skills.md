@@ -5,11 +5,11 @@ Skills are purchased using **XP**, obtained from Quests or dropped by Zombies. S
 
 | Level | XP Cost |
 |-------|---------|
-| 1     | 5XP     |
-| 2     | 10XP    |
-| 3     | 15XP    |
-| 4     | 20XP    |
-| 5     | 25XP    |
+| 1     | 10XP     |
+| 2     | 15XP    |
+| 3     | 20XP    |
+| 4     | 25XP    |
+| 5     | 30XP    |
 
 > **Note:** Skills will **reset upon death**.
 
@@ -50,18 +50,18 @@ Enhances food benefits and recipes.
 - Level 1: +0.5 Hunger from food  
 - Level 2: Unlock craftable food recipes (Jacket Potato, Cereal Ball, Cheese, PB&J)  
 - Level 3: +1 Hunger from food  
-- Level 4: Hunger decreases slower  
-- Level 5: +1.5 Hunger from food  
+- Level 4: Unlock craftable food recipes (Noodle Surprise, Cheesy Nachos, Breakfast Sandwich) 
+- Level 5: Hunger decreases slower 
 
 ---
 
 ## Doctor
 Enhances healing and health item effects.  
-- Level 1: +0.5 Health when using items on self  
-- Level 2: Unlock craftable health recipes (Splint, Tourniquet, Bandaid, Small Medkit)  
-- Level 3: +0.5 Health when healing others  
-- Level 4: +1 Health when using items on self  
-- Level 5: +1 Health when healing others  
+- Level 1: +0.5 Health when using healing self 
+- Level 2: +0.5 Health when healing others  
+- Level 3: Unlock craftable health recipes (Splint, Tourniquet, Bandaid, Small Medkit, Disinfectant Spray & Antibiotic Drink)   
+- Level 4: +1 Health when healing others  
+- Level 5: +1 Health when healing self 
 
 > Animation remains the same; only the health effect changes.
 
@@ -73,7 +73,6 @@ Reduced fall damage, Improve stealth and sneaking speed.
 - Level 2: +15% sneak speed   
 - Level 3: Zombie detection reduced from 5 → 4 blocks when sneaking 
 - Level 4: +30% sneak speed 
-- Level 5: Zombie detection reduced from 4 → 3 blocks when sneaking 
 
 ---
 
