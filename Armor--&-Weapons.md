@@ -123,7 +123,8 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 
 - Scrap Metal Spear - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312 *(Crafting: Plank, 4x Scrap Metal, Duct Tape)*  
 - Machete Bat - Attack Damage 7.0, Attack Speed 1.7, Max Durability 312 *(Crafting: Machete, Cricket Bat, 2x Duct Tape)*  
-- Plate Spear - Attack Damage 4.0, Attack Speed 1.5, Max Durability 180 *(Crafting: 2x Broken Plates, Cane, Duct Tape)*  
+- Plate Spear - Attack Damage 4.0, Attack Speed 1.5, Max Durability 180 *(Crafting: 2x Broken Plates, Cane, Duct Tape)*
+- Cane Sword - Attack Damage 5.0, Attack Speed 1.7, Max Durability 200 *(Crafting: Cane, Sheet Metal, 2x Duct Tape)*  
 
 ---
 
