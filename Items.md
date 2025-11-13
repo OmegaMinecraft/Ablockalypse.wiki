@@ -51,8 +51,8 @@
 - **Toasted Bread** - Restores 2 Hunger Points, Saturation 1.2 (Cook Moldy Bread on Campfire)
 
 ## Crafted (Chef Skill Required)
-- **Breakfast Sandwich** - Restores 5 Hunger Points, Saturation 2.8 / 1o seconds Regeneration / 20 Seconds Absorption 
-- **Cereal Ball** - Restores 3 Hunger Points, Saturation 2.0 / Sugar Rush! 10 seconds of increased Speed
+- **Breakfast Sandwich** - Restores 5 Hunger Points, Saturation 2.8 / 1o seconds Regeneration / 20 Seconds Absorption (*Crafting: 2x Half Eaten Burger, Butter, Toasted Bread*)
+- **Cereal Ball** - Restores 3 Hunger Points, Saturation 2.0 / Sugar Rush! 10 seconds of increased Speed (*Crafting: 2x Sour Milk, Cooking Oil*)
 - **Cheesy Nachos** - Restores 4.5 Hunger Points, Saturation 2.4 / 1o seconds Regeneration / 60 Seconds Absorption (*Crafting: Cheese, Trail Mix, Stale Potato Chips*)
 - **Jacket Potato** - Restores 5 Hunger Points, Saturation 2.4 (Cook Uncooked Jacket Potato on Campfire)
 - **Noodle Surprise** - Restores 5 Hunger Points, Saturation 2.6 / 2o seconds Regeneration (*Crafting: Instant Noodles, Boiled Water, Raw Drumstick, Garlic*)
