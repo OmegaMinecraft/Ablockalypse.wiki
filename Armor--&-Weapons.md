@@ -67,29 +67,37 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 - Cane - Attack Damage 2.0, Attack Speed 1.2, Max Durability 35  
 - Broom - Attack Damage 2.0, Attack Speed 0.8, Max Durability 35  
 - Oar - Attack Damage 3.0, Attack Speed 1.0, Max Durability 105  
-- Baseball Bat - Attack Damage 4.0, Attack Speed 1.2, Max Durability 165  
+- Baseball Bat - Attack Damage 4.0, Attack Speed 1.2, Max Durability 165
 
 ### Uncommon
 
 - Crowbar - Attack Damage 4.0, Attack Speed 1.2, Max Durability 185 *(also used for breaking glass)*  
-- Claw Hammer - Attack Damage 4.0, Attack Speed 1.6, Max Durability 185  
+- Claw Hammer - Attack Damage 4.0, Attack Speed 1.6, Max Durability 185
 
 ### Rare
 
 - Wrench - Attack Damage 4.0, Attack Speed 1.2, Max Durability 250  
-- Cricket Bat - Attack Damage 4.0, Attack Speed 1.4, Max Durability 250  
+- Cricket Bat - Attack Damage 4.0, Attack Speed 1.4, Max Durability 250
+
+### Very Rare
+
+- Baton - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312
 
 ### Epic
 
 - SledgeHammer - Attack Damage 9.0, Attack Speed 0.6, Max Durability 502  
 
-### Unique
+### Crafted
 
 - Oar Pin - Attack Damage 5.0, Attack Speed 1.6, Max Durability 180 *(Crafting: Oar, Rolling Pin, 2x Duct Tape)*  
 
 ---
 
 ## Sharp Weapons
+
+### Common
+
+- Kitchen Knife - Attack Damage 3.0, Attack Speed 1.4, Max Durability 105 
 
 ### Uncommon
 
@@ -103,14 +111,15 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 
 - Machete - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312  
 - Fire Axe - Attack Damage 7.0, Attack Speed 1.0, Max Durability 312  
-- Hunting Knife - Attack Damage 6.0, Attack Speed 2.0, Max Durability 312  
+- Hunting Knife - Attack Damage 6.0, Attack Speed 2.0, Max Durability 312
+- Combat Knife - Attack Damage 6.0, Attack Speed 1.8, Max Durability 312   
 
 ### Epic
 
 - Katana - Attack Damage 7.0, Attack Speed 1.8, Max Durability 312  
 - Scythe - Attack Damage 7.0, Attack Speed 1.6, Max Durability 502  
 
-### Unique
+### Crafted
 
 - Scrap Metal Spear - Attack Damage 6.0, Attack Speed 1.6, Max Durability 312 *(Crafting: Plank, 4x Scrap Metal, Duct Tape)*  
 - Machete Bat - Attack Damage 7.0, Attack Speed 1.7, Max Durability 312 *(Crafting: Machete, Cricket Bat, 2x Duct Tape)*  
