@@ -65,36 +65,36 @@
 
 ## Common
 - **Dirty Water** - Restores 2 Thirst Points / 10 seconds Poison 
-- **Water Bottle** - Restores 3 Thirst Points
 - **Rain Water** - Restores 3 Thirst Points 
 
 ## Uncommon
 - **Ablocka Cola** - Restores 2.5 Thirst Points / Sugar Rush! 10 seconds of increased speed
-- **Soda** - Restores 2 Thirst Points / Sugar Rush! 10 seconds of increased speed, 10 seconds increased hunger 
+- **Soda** - Restores 2 Thirst Points / Sugar Rush! 10 seconds of increased Speed I, 10 seconds increased hunger
+- **Water Bottle** - Restores 3 Thirst Points
 
 ## Rare
-- **Fruit Juice** - Restores 3 Thirst Points / 10 seconds of Regeneration 
+- **Fruit Juice** - Restores 3 Thirst Points / 10 seconds of Regeneration I
 
 ## Very Rare
 - **Protein Shake** - Restores 2 Thirst Points / 60 seconds of Damage Resistance  
 
 ## Epic
-- **Energy Drink** - Restores 4 Thirst Points / 60 seconds on increased speed, 60 seconds +3 Attack damage, 10 seconds increased hunger
-- **Espresso Shot** - Restores 2 Thirst Points / 60 seconds on increased speed 
-- **Coffee** - Restores 2.5 Thirst Points / 60 seconds on increased speed, 10 seconds increased hunger  
-- **Red Beef** - Restores 3 Thirst Points / 40 seconds on increased speed, 40 seconds +3 Attack damage, 10 seconds increased hunger 
+- **Energy Drink** - Restores 4 Thirst Points / 60 seconds on increased Speed I, 60 seconds Attack damage I, 10 seconds increased hunger
+- **Espresso Shot** - Restores 2 Thirst Points / 60 seconds on increased Speed II
+- **Coffee** - Restores 2.5 Thirst Points / 60 seconds on increased Speed II, 10 seconds increased hunger  
+- **Red Beef** - Restores 3 Thirst Points / 40 seconds on increased speed II, 40 seconds Attack damage I, 10 seconds increased hunger 
 
 ## Crafted
 - **Boiled Water** - Restores 3 Thirst Points (Cooked Dirty Water on Campfire)
 - **Muddy Water** - Restores 2.5 Thirst Points (*Crafting: Dirty Water, 2x Cloth*)
 - **Weak Tonic** - Restores 2 Thirst & 1 Health Points (*Crafting: Garlic, Vinegar, Dirty Water*)
-- **Health Shake** - Restores 4 Thirst & 1 Health Points / 60 seconds on increased speed, 40 seconds +3 Attack damage (*Crafting: Protein Shake, Banana Peel, Jar of Honey, Garlic*) 
-- **Smoothie** - Restores 2.5 Thirst Points / 60 seconds of Damage Resistance (*Crafting: 2x Apple Core, 2x Banana Peel, 2x Sour Milk*) 
-- **Herbal Tea** - Restores 2 Thirst Points, 1 Health Point (*Crafting: Herbal Teabag, Broken Bottle, Boiled Water*)  
-- **Weak Coffee** - Restores 2 Thirst Points / 30 seconds of +3 Attack Damage, 10 seconds increased hunger (*Crafting: 2x Coffee Beans, Boiled Water, Broken Bottle*)
+- **Health Shake** - Restores 4 Thirst & 1 Health Points / 60 seconds on increased Speed II, 40 seconds Attack damage I (*Crafting: Protein Shake, Banana Peel, Jar of Honey, Garlic*) 
+- **Smoothie** - Restores 2.5 Thirst Points / 60 seconds of Damage Resistance II (*Crafting: 2x Apple Core, 2x Banana Peel, 2x Sour Milk*) 
+- **Herbal Tea** - Restores 2 Thirst Points, 1 Health Point and 5 seconds of Regeneration (*Crafting: Herbal Teabag, Broken Bottle, Boiled Water*)  
+- **Weak Coffee** - Restores 2 Thirst Points / 30 seconds of Attack Damage I, 10 seconds increased hunger (*Crafting: 2x Coffee Beans, Boiled Water, Broken Bottle*)
 
 ## Crafted (Doctor Skill Required)
-- **Antibiotic Tonic** - Restores 4 Thirst & 2 Health Points (*Crafting: Weak Tonic, Jar of Honey, Rain Water*)
+- **Antibiotic Tonic** - Restores 4 Thirst & 2 Health Points and 5 seconds of Regeneration (*Crafting: Weak Tonic, Jar of Honey, Rain Water*)
 
 ---
 
