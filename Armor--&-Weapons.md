@@ -2,43 +2,49 @@
 
 ## Helmets
 
-- **COMMON** Bicycle Helmet - Armor +1, Max Durability 55  
-- **UNCOMMON** Construction Hat - Armor +2, Max Durability 77  
-- **RARE** Football Helmet - Armor +1, Armor Toughness +2, Max Durability 55  
-- **RARE** Hockey Helmet - Armor +2, Max Durability 165  
-- **RARE** Motorcycle Helmet - Armor +2, Max Durability 165  
-- **EPIC** Tactical Helmet - Armor +3, Armor Toughness +2, Max Durability 363  
-- **EPIC** Riot Helmet - Armor +3, Armor Roughness +2, Max Durability 350  
+- **COMMON** Bicycle Helmet - Armor +1, Max Durability 40  
+- **UNCOMMON** Construction Hat - Armor +2, Max Durability 90 
+- **RARE** Football Helmet - Armor +1, Armor Toughness +2, Max Durability 250 
+- **RARE** Hockey Helmet - Armor +2, Max Durability 150
+- **RARE** Motorcycle Helmet - Armor +2, Max Durability 155  
+- **EPIC** Tactical Helmet - Armor +3, Armor Toughness +2, Max Durability 340 
+- **EPIC** Riot Helmet - Armor +3, Armor Roughness +2, Max Durability 330  
 
 ## Chestplates
 
-- **COMMON** Life Jacket - Armor +3, Max Durability 80  
-- **COMMON** Hi-Vis Vest - Armor +3, Max Durability 80  
-- **RARE** Leather Vest - Armor +4, Max Durability 240  
-- **RARE** Football Shoulder Pads - Armor +5, Max Durability 112  
+- **COMMON** Life Jacket - Armor +3, Max Durability 70  
+- **COMMON** Hi-Vis Vest - Armor +3, Max Durability 70  
+- **RARE** Leather Vest - Armor +4, Max Durability 200  
+- **RARE** Football Shoulder Pads - Armor +5, Max Durability 140  
 - **RARE** Baseball Chest Protector - Armor +5, Max Durability 240  
-- **VERY RARE** Bullet Proof Vest - Armor +6, Armor Toughness +2, Max Durability 240  
-- **EPIC** Tactical Vest - Armor +8, Armor Toughness +2, Max Durability 528  
+- **VERY RARE** Bullet Proof Vest - Armor +6, Armor Toughness +2, Max Durability 300  
+- **EPIC** Tactical Vest - Armor +8, Armor Toughness +2, Max Durability 500
+- **SEASONAL** Fur Hood - Armor +2, Max Durability 340, Cold Resistance +2
+- **UNIQUE** Hazmat Helmet - Armor +3, Armor Toughness +1, Max Durability 225
 
 ## Leggings
 
-- **COMMON** Hockey Shorts - Armor +2, Max Durability 75  
-- **UNCOMMON** Football Pants - Armor +2, Max Durability 80  
-- **UNCOMMON** Knee Pads - Armor +3, Max Durability 105  
-- **RARE** Thick Jeans - Armor +4, Max Durability 225  
-- **VERY RARE** Leather Pants - Armor +5, Max Durability 225  
-- **EPIC** Police Pants - Armor +6, Armor Toughness +2, Max Durability 475  
-- **EPIC** Tactical Pants - Armor +6, Armor Toughness +2, Max Durability 495  
+- **COMMON** Hockey Shorts - Armor +2, Max Durability 60  
+- **UNCOMMON** Football Pants - Armor +2, Max Durability 100  
+- **UNCOMMON** Knee Pads - Armor +3, Max Durability 120  
+- **RARE** Thick Jeans - Armor +4, Max Durability 190 
+- **VERY RARE** Leather Pants - Armor +5, Max Durability 230  
+- **EPIC** Police Pants - Armor +6, Armor Toughness +2, Max Durability 450  
+- **EPIC** Tactical Pants - Armor +6, Armor Toughness +2, Max Durability 470
+- **SEASONAL** Fur Pants - Armor +3, Max Durability 400, Cold Resistance +3
+- **UNIQUE** Hazmat Suit Pants - Armor +5, Armor Toughness +1, Max Durability 300 
 
 ## Boots
 
-- **COMMON** Running Shoes - Armor +1, Max Durability 65  
-- **COMMON** Rain Boots - Armor +1, Max Durability 80  
-- **UNCOMMON** Leather Boots - Armor +2, Max Durability 150  
-- **RARE** Firefighter Boots - Armor +1, Max Durability 195  
-- **VERY RARE** Steel Toe Boots - Armor +2, Max Durability 195  
-- **EPIC** Patrol Boots - Armor +3, Armor Toughness +2, Max Durability 410  
-- **EPIC** Tactical Boots - Armor +3, Armor Toughness +2, Max Durability 429  
+- **COMMON** Running Shoes - Armor +1, Max Durability 55  
+- **COMMON** Rain Boots - Armor +1, Max Durability 65  
+- **UNCOMMON** Leather Boots - Armor +2, Max Durability 130  
+- **RARE** Firefighter Boots - Armor +1, Max Durability 175  
+- **VERY RARE** Steel Toe Boots - Armor +2, Max Durability 220 
+- **EPIC** Patrol Boots - Armor +3, Armor Toughness +2, Max Durability 380  
+- **EPIC** Tactical Boots - Armor +3, Armor Toughness +2, Max Durability 400
+- **CRAFTED** Fur Trimmed Boots - Armor +3, Max Durability 300, Cold Resistance +2
+- **UNIQUE** Hazmat Boots - Armor +3, Armor Toughness +1, Max Durability 250 
 
 ## Other
 
@@ -63,20 +69,20 @@ There are 3 types of weapons in Ablockalypse: **Blunt**, **Sharp**, and **Ranged
 ### Common
 
 - Plank - Attack Damage 3.0, Attack Speed 0.8, Max Durability 35 *(Crafting: 16x Sticks)*  
-- Rolling Pin - Attack Damage 3.0, Attack Speed 0.8, Max Durability 65  
-- Cane - Attack Damage 2.0, Attack Speed 1.2, Max Durability 35  
-- Broom - Attack Damage 2.0, Attack Speed 0.8, Max Durability 35  
-- Oar - Attack Damage 3.0, Attack Speed 1.0, Max Durability 105  
-- Baseball Bat - Attack Damage 4.0, Attack Speed 1.2, Max Durability 165
+- Rolling Pin - Attack Damage 3.0, Attack Speed 1.0, Max Durability 55  
+- Cane - Attack Damage 2.0, Attack Speed 1.3, Max Durability 40 
+- Broom - Attack Damage 2.0, Attack Speed 1.0, Max Durability 35  
+- Oar - Attack Damage 3.0, Attack Speed 1.1, Max Durability 85  
+- Baseball Bat - Attack Damage 4.0, Attack Speed 1.5, Max Durability 140
 
 ### Uncommon
 
-- Crowbar - Attack Damage 4.0, Attack Speed 1.2, Max Durability 185 *(also used for breaking glass)*  
-- Claw Hammer - Attack Damage 4.0, Attack Speed 1.6, Max Durability 185
+- Crowbar - Attack Damage 3.5, Attack Speed 1.3, Max Durability 185 
+- Claw Hammer - Attack Damage 5.0, Attack Speed 1.0, Max Durability 170
 
 ### Rare
 
-- Wrench - Attack Damage 4.0, Attack Speed 1.2, Max Durability 250  
+- Wrench - Attack Damage 5.0, Attack Speed 1.2, Max Durability 250  
 - Cricket Bat - Attack Damage 4.0, Attack Speed 1.4, Max Durability 250
 
 ### Very Rare
