@@ -2,14 +2,14 @@ The Seasons have taken effect in the world of Greenfield, and with that new chal
 
 ## Temperature System
 During Winter, survivors must manage their body temperature to avoid freezing. The temperature fluctuates throughout the day and night, with nights being significantly colder and more dangerous.
+/temperature will show you your current stats and any buffs/debuffs
 
 ## Temperature Ranges
 **Daytime:**
-Base temperature: 12°C Range: -13°C to 3°C
+Base temperature: Average 12°C 
 
 **Nighttime:**
-Base temperature: 9°C Range: -14°C to 1°C
-
+Base temperature: Average 9°C 
 
 ## Cold Effects
 Your body temperature determines whether you suffer cold-related effects:
@@ -40,19 +40,16 @@ Certain conditions make the cold even more dangerous:
 - **Rain/Snow:** -5°C penalty
 - **Water:** -10°C penalty (swimming or standing in water)
 
-
 ## Cold Front Events
 Occasionally, severe cold fronts sweep through Greenfield:
-
-5% chance to occur each cycle
-Reduces temperature by an additional 10°C
-Lasts for 90 seconds
-Can make survival extremely challenging even with preparation
-
+- 5% chance to occur each cycle
+- Reduces temperature by an additional 10°C
+- Lasts for 90 seconds
+- Can make survival extremely challenging even with preparation
 
 ## Tips for Survival
 - Always carry campfire-cooked food for emergencies
-- Build shelters with proper roofing in areas you frequent
+- Build shelters with proper roofing
 - Avoid water and rain when possible during cold periods
 - Nights are deadly - plan your activities accordingly
 - Craft Fur Armor as soon as possible for consistent protection
