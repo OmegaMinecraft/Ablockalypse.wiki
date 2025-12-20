@@ -2,7 +2,7 @@ The Seasons have taken effect in the world of Greenfield, and with that new chal
 
 ## Temperature System
 During Winter, survivors must manage their body temperature to avoid freezing. The temperature fluctuates throughout the day and night, with nights being significantly colder and more dangerous.
-/temperature will show you your current stats and any buffs/debuffs
+**/temperature** or **/temp** will show you your current stats and any buffs/debuffs
 
 ## Temperature Ranges
 **Daytime:**
