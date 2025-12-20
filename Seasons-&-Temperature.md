@@ -41,7 +41,7 @@ Certain conditions make the cold even more dangerous:
 - **Water:** -10°C penalty (swimming or standing in water)
 
 
-## # Cold Front Events
+## Cold Front Events
 Occasionally, severe cold fronts sweep through Greenfield:
 
 5% chance to occur each cycle
