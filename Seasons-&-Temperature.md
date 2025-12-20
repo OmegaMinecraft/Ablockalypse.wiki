@@ -6,10 +6,10 @@ During Winter, survivors must manage their body temperature to avoid freezing. T
 
 ## Temperature Ranges
 **Daytime:**
-Base temperature: Average 12°C 
+Base temperature: Average 12°C (ranges from -1°C to 15°C)
 
 **Nighttime:**
-Base temperature: Average 9°C 
+Base temperature: Average 9°C (ranges from -5°C to 10°C)
 
 ## Cold Effects
 Your body temperature determines whether you suffer cold-related effects:
